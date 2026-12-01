@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-10-31T15:43:44Z",
+  "genere": "2026-12-01T02:17:50Z",
   "conseil": "5764",
   "seances": [
     {
@@ -21,7 +21,14 @@
     {
       "cle": "5764/2026-12-07",
       "date": "2026-12-07T18:30",
-      "points": 0
+      "points": 0,
+      "documents": [
+        {
+          "titre": "Ordre du jour",
+          "date": null,
+          "lien": "https://www.vallorbe.ch/_doc/7384942"
+        }
+      ]
     },
     {
       "cle": "5764/2026-10-26",

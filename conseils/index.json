@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-30T11:54:34Z",
+  "genere": "2026-12-01T02:17:50Z",
   "conseils": [
     {
       "cle": "vd",
@@ -1254,8 +1254,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 38,
-      "prochaine_seance": "5649/2026-11-30",
-      "derniere_seance": "5649/2026-10-05"
+      "prochaine_seance": null,
+      "derniere_seance": "5649/2026-11-30"
     },
     {
       "cle": "5654",
@@ -1435,20 +1435,7 @@
       "objets_par_annee": {
         "2026": 8
       },
-      "recents": [
-        {
-          "cle": "5401/2026-13",
-          "numero": "2026-13",
-          "type": "Préavis",
-          "depose": "2026-11-16",
-          "titre": "Projets de Budgets 2027",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 5,
       "prochaine_seance": null,
       "derniere_seance": "5401/2026-10-29"
@@ -1486,30 +1473,6 @@
           "type": "Préavis",
           "depose": "2026-11-18",
           "titre": "Préavis n° 12/2026 de la Municipalité au Conseil communal relatif à la demande de crédit d’étude pour l’élaboration du plan d’affectation de la zone industrielle Les Vernes",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5413/10-26",
-          "numero": "10-26",
-          "type": "Préavis",
-          "depose": "2026-11-16",
-          "titre": "Préavis N° 10 / 2026 de la Municipalité au Conseil communal relatif au budget de fonctionnement pour l’année 2027",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5413/05-26",
-          "numero": "05-26",
-          "type": "Préavis",
-          "depose": "2026-11-16",
-          "titre": "Préavis N° 05/2026 de la Municipalité au Conseil communal relatif à l’adoption du règlement communal sur la protection du patrimoine arboré",
           "auteurs": [],
           "nombre_auteurs": 0,
           "statut": null,
