@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-28T21:47:32Z",
+  "genere": "2026-12-01T19:40:13Z",
   "conseil": "5851",
   "seances": [
     {
@@ -25,8 +25,25 @@
     },
     {
       "cle": "5851/2026-12-07",
-      "date": "2026-12-07T19:00",
-      "points": 0
+      "date": "2026-12-07T18:30",
+      "points": 0,
+      "documents": [
+        {
+          "titre": "ALLAMAN_CG_Convocation et Ordre du Jour_07 DEC 2026_18h30",
+          "date": null,
+          "lien": "https://www.allaman.ch/_doc/7385542"
+        },
+        {
+          "titre": "Préavis 2026-11_Budget_2027",
+          "date": null,
+          "lien": "https://www.allaman.ch/_doc/7385545"
+        },
+        {
+          "titre": "Préavis 2026-12_crédit direction de traveaux café de la gare",
+          "date": null,
+          "lien": "https://www.allaman.ch/_doc/7385548"
+        }
+      ]
     },
     {
       "cle": "5851/2026-10-26",
