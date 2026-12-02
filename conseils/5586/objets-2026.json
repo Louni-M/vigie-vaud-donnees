@@ -1,9 +1,49 @@
 {
   "version": 1,
-  "genere": "2026-11-28T14:20:58Z",
+  "genere": "2026-12-02T15:53:57Z",
   "conseil": "5586",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "5586/POS26-138",
+      "numero": "POS26/138",
+      "type": "Postulat",
+      "depose": "2026-12-08",
+      "titre": "Un métier qui a du chien",
+      "auteurs": [
+        {
+          "nom": "Ilias Panchard",
+          "parti": "V"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Déposé",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
+    {
+      "cle": "5586/POS26-139",
+      "numero": "POS26/139",
+      "type": "Postulat",
+      "depose": "2026-11-27",
+      "titre": "Cambriolages : les bons réflexes méritent une campagne régulière",
+      "auteurs": [
+        {
+          "nom": "Serge De Ribaupierre",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Déposé",
+        "date": "2026-11-27"
+      },
+      "derniere_etape": "2026-11-27",
+      "communes": []
+    },
     {
       "cle": "5586/POS26-133",
       "numero": "POS26/133",
@@ -82,6 +122,46 @@
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
+      "communes": []
+    },
+    {
+      "cle": "5586/POS26-136",
+      "numero": "POS26/136",
+      "type": "Postulat",
+      "depose": "2026-11-23",
+      "titre": "\"Des places d'intervention pour celles et ceux qui réparent la ville\"",
+      "auteurs": [
+        {
+          "nom": "Mountazar Jaffar",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Déposé",
+        "date": "2026-11-23"
+      },
+      "derniere_etape": "2026-11-23",
+      "communes": []
+    },
+    {
+      "cle": "5586/POS26-135",
+      "numero": "POS26/135",
+      "type": "Postulat",
+      "depose": "2026-11-20",
+      "titre": "\"Ouvrir les portes du poste de police aux jeunes lausannois-es \"",
+      "auteurs": [
+        {
+          "nom": "Samson Yemane",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Déposé",
+        "date": "2026-11-20"
+      },
+      "derniere_etape": "2026-11-20",
       "communes": []
     },
     {

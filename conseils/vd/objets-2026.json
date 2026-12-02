@@ -1,9 +1,274 @@
 {
   "version": 1,
-  "genere": "2026-11-27T15:43:23Z",
+  "genere": "2026-12-02T15:53:57Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_QUE_110",
+      "numero": "26_QUE_110",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Harcèlement : nombre d'enfants consultant pour des blessures dans les institutions de santé vaudoises",
+      "auteurs": [
+        {
+          "nom": "Sébastien Cala",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_109",
+      "numero": "26_QUE_109",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Vaisselle réutilisable – tous à la même enseigne",
+      "auteurs": [
+        {
+          "nom": "Alberto Mocchi",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_108",
+      "numero": "26_QUE_108",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Grève dans la fonction publique: une illicéité sans conséquence?",
+      "auteurs": [
+        {
+          "nom": "Florence Gross",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_107",
+      "numero": "26_QUE_107",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Proportionnalité de l'action de la police lors de la manifestation du 24 novembre 2026 à Lausanne",
+      "auteurs": [
+        {
+          "nom": "Yves Paccaud",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": [
+        {
+          "ofs": 5586,
+          "origine": "titre"
+        }
+      ]
+    },
+    {
+      "cle": "vd/26_QUE_106",
+      "numero": "26_QUE_106",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "700 millions de signatures et moi et moi et moi !",
+      "auteurs": [
+        {
+          "nom": "Henri Klunge",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_105",
+      "numero": "26_QUE_105",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "L’UPRAD doit-elle surveiller la Ligue des Musulmans de Suisse ?",
+      "auteurs": [
+        {
+          "nom": "Jacques-André Haury",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_104",
+      "numero": "26_QUE_104",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Le gaz vert banni ou conquis",
+      "auteurs": [
+        {
+          "nom": "Jean-Rémy Chevalley",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_103",
+      "numero": "26_QUE_103",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Romande Energie Holding est-elle alignée sur la stratégie cantonale en matière de géothermie",
+      "auteurs": [
+        {
+          "nom": "Pierre-André Romanens",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_102",
+      "numero": "26_QUE_102",
+      "type": "Simple question",
+      "depose": "2026-12-01",
+      "titre": "Futur décret sécheresse 2026 : le Conseil d’État y intégrera-t-il les cultures spéciales ?",
+      "auteurs": [
+        {
+          "nom": "Philippe Jobin",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_73",
+      "numero": "26_POS_73",
+      "type": "Postulat",
+      "depose": "2026-12-01",
+      "titre": "Pour des infrastructures cyclables plus sûres, moins gourmandes en terrain et moins coûteuses",
+      "auteurs": [
+        {
+          "nom": "Jean-Luc Bezençon",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_72",
+      "numero": "26_POS_72",
+      "type": "Postulat",
+      "depose": "2026-12-01",
+      "titre": "Postulat One Health : comment adopter cette approche globale de la santé dans le canton de Vaud ?",
+      "auteurs": [
+        {
+          "nom": "Anna Perret",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_71",
+      "numero": "26_POS_71",
+      "type": "Postulat",
+      "depose": "2026-12-01",
+      "titre": "Évaluer la faisabilité d’un projet pilote de vote électronique dans le canton de Vaud",
+      "auteurs": [
+        {
+          "nom": "Yannick Maury",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_70",
+      "numero": "26_POS_70",
+      "type": "Postulat",
+      "depose": "2026-12-01",
+      "titre": "Sport d'élite et études à l'UNIL : Ne plus devoir choisir entre un championnat du monde et un travail pratique : pour un véritable statut d'étudiant·e sportif·ve d'élite à l'UNIL",
+      "auteurs": [
+        {
+          "nom": "Sergei Aschwanden",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
     {
       "cle": "vd/26_PAR_25",
       "numero": "26_PAR_25",
@@ -13,6 +278,26 @@
       "auteurs": [
         {
           "nom": "Marc Morandi",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Traité",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_85",
+      "numero": "26_MOT_85",
+      "type": "Motion",
+      "depose": "2026-12-01",
+      "titre": "Poursuivre le développement du tourisme quatre saisons dans le canton de Vaud",
+      "auteurs": [
+        {
+          "nom": "Quentin Racine",
           "parti": "PLR"
         }
       ],
@@ -43,9 +328,9 @@
       "nombre_auteurs": 4,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       },
-      "derniere_etape": "2026-12-01",
+      "derniere_etape": "2026-12-02",
       "communes": []
     },
     {
@@ -67,6 +352,326 @@
       "nombre_auteurs": 4,
       "statut": {
         "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_169",
+      "numero": "26_INT_169",
+      "type": "Interpellation",
+      "depose": "2026-12-01",
+      "titre": "Quand jouet rime avec danger",
+      "auteurs": [
+        {
+          "nom": "Claude Nicole Grin",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_168",
+      "numero": "26_INT_168",
+      "type": "Interpellation",
+      "depose": "2026-12-01",
+      "titre": "Pénurie de logements dans la Broye-Vully : quelles mesures pour un district qui bascule ?",
+      "auteurs": [
+        {
+          "nom": "Sébastien Pedroli",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_167",
+      "numero": "26_INT_167",
+      "type": "Interpellation",
+      "depose": "2026-12-01",
+      "titre": "Quel suivi des audits dans les institutions sociales subventionnées par le Canton ?",
+      "auteurs": [
+        {
+          "nom": "Yannick Maury",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_161",
+      "numero": "26_HQU_161",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Comment mettre en oeuvre les propos du Procureur général",
+      "auteurs": [
+        {
+          "nom": "Denis Corboz",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_160",
+      "numero": "26_HQU_160",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Paquet lait 2026, quand l’Etat change les règles après le match ?",
+      "auteurs": [
+        {
+          "nom": "Jean-Bernard Chevalley",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_159",
+      "numero": "26_HQU_159",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Après un été torride et sec, des nouvelles du Conseil scientifique romand pour le climat?",
+      "auteurs": [
+        {
+          "nom": "Laurent Balsiger",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_158",
+      "numero": "26_HQU_158",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Après travaux, des hausses de loyer presque deux fois plus fortes ?",
+      "auteurs": [
+        {
+          "nom": "Pierre Zwahlen",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_157",
+      "numero": "26_HQU_157",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Le Conseil scientifique romand pour le climat restera-t-il muet ?",
+      "auteurs": [
+        {
+          "nom": "Pierre Zwahlen",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_156",
+      "numero": "26_HQU_156",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "28% d'établissements récidivent et vendent de l'alcool aux mineurs : quelle est l'étape suivante ?",
+      "auteurs": [
+        {
+          "nom": "Rebecca Joly",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_155",
+      "numero": "26_HQU_155",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Route de la Branvaude: un chantier qui a coupé la faune de son territoire. Quelles actions urgentes le Conseil d’Etat prendra-t-il ?",
+      "auteurs": [
+        {
+          "nom": "Jean Valentin de Saussure",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_154",
+      "numero": "26_HQU_154",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Lettre ouverte d’organisations sociales : le département en charge du logement indifférent ?",
+      "auteurs": [
+        {
+          "nom": "Chloé Besse",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_153",
+      "numero": "26_HQU_153",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Pourquoi ne pas intégrer des entités du domaine de la mobilité dans les projets d’agglomérations ?",
+      "auteurs": [
+        {
+          "nom": "Laurence Cretegny",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_152",
+      "numero": "26_HQU_152",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Commune de taxation",
+      "auteurs": [
+        {
+          "nom": "Jerome De Benedictis",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_151",
+      "numero": "26_HQU_151",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Fixation de la valeur du point des physiothérapeutes",
+      "auteurs": [
+        {
+          "nom": "Thierry Schneiter",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_150",
+      "numero": "26_HQU_150",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Le Conseil d'État entend-il révoquer Michaël Buffat du conseil d’administration de l’ECA?",
+      "auteurs": [
+        {
+          "nom": "Mathilde Marendaz",
+          "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-01"
+      },
+      "derniere_etape": "2026-12-01",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_HQU_149",
+      "numero": "26_HQU_149",
+      "type": "Question orale",
+      "depose": "2026-12-01",
+      "titre": "Assises de la chaîne pénale : comment intégrer les expert·e·s externes aux décisions sur la politique criminelle commune ?",
+      "auteurs": [
+        {
+          "nom": "Mathilde Marendaz",
+          "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -86,7 +691,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -106,7 +711,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -126,7 +731,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -166,7 +771,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -246,7 +851,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -266,7 +871,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -286,7 +891,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -306,7 +911,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -326,7 +931,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
       },
       "derniere_etape": "2026-12-01",
@@ -602,9 +1207,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       },
-      "derniere_etape": "2026-12-01",
+      "derniere_etape": "2026-12-02",
       "communes": [
         {
           "ofs": 5713,
@@ -1649,9 +2254,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       },
-      "derniere_etape": "2026-12-01",
+      "derniere_etape": "2026-12-02",
       "communes": []
     },
     {
@@ -1669,9 +2274,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       },
-      "derniere_etape": "2026-12-01",
+      "derniere_etape": "2026-12-02",
       "communes": []
     },
     {

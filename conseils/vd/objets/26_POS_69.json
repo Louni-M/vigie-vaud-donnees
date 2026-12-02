@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "genere": "2026-11-27T15:43:23Z",
+  "genere": "2026-12-02T15:53:57Z",
   "id": 343759,
   "numero": "26_POS_69",
   "type": "Postulat",
   "statut": {
-    "libelle": "A l'ordre du jour",
+    "libelle": "Renvoyée à commission",
     "date": "2026-12-01"
   },
   "depose": "2026-11-24",
@@ -30,6 +30,10 @@
     {
       "date": "2026-12-01",
       "libelle": "A l'ordre du jour"
+    },
+    {
+      "date": "2026-12-01",
+      "libelle": "Transférer"
     }
   ],
   "documents": [],

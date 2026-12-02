@@ -1,9 +1,45 @@
 {
   "version": 1,
-  "genere": "2026-11-27T15:43:23Z",
+  "genere": "2026-12-02T15:53:57Z",
   "id": 34551,
   "date": "2026-12-02",
-  "nom": "Séance du Grand Conseil (prévue)",
-  "lien": "https://www.vd.ch/gc/seances-du-grand-conseil",
-  "ordre_du_jour": []
+  "nom": "Séance du Grand Conseil du mercredi 2 décembre 2026 (sans fin si nécessaire)",
+  "lien": "https://www.vd.ch/gc/seances-du-grand-conseil/detail-seance/seance-gc/1033719",
+  "ordre_du_jour": [
+    {
+      "numero": "3",
+      "titre": "EMPD (1er débat) (Suite des débats) Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027.",
+      "categorie": null,
+      "resultat": null,
+      "objet": "vd/26_LEG_95"
+    },
+    {
+      "numero": "4",
+      "titre": "EMPD (1er débat) Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027 complémentaire.",
+      "categorie": null,
+      "resultat": null,
+      "objet": "vd/26_LEG_196"
+    },
+    {
+      "numero": "5",
+      "titre": "Initiative Didier Lohri et consorts - Initiative parlementaire Élections communales : pour que l'inscription dans les délais compte (modification de l'art. 41 LEDP) (Développement et demande de prise en considération immédiate).",
+      "categorie": null,
+      "resultat": null,
+      "objet": "vd/26_INI_16"
+    },
+    {
+      "numero": "6",
+      "titre": "Initiative Romain Pilloud et consorts au nom d'Alice Kaeser (V'L), Nicolas Suter (PLR), Yannick Maury (VER) et Elodie Lopez (EàG) - Protection des enfants accueillis : combler une lacune du casier judiciaire (Développement et demande de prise en considération immédiate).",
+      "categorie": null,
+      "resultat": null,
+      "objet": "vd/26_INI_17"
+    },
+    {
+      "numero": "7",
+      "titre": "Postulat Jacques-André Haury et consorts au nom Au nom des Vert'libéraux - demandant un bilan de l'application vaudoise de la LAVI dans le cadre du drame de Crans Montana (Développement et demande de prise en considération immédiate).",
+      "categorie": null,
+      "resultat": null,
+      "objet": "vd/26_POS_65"
+    }
+  ]
 }
