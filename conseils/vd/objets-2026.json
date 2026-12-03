@@ -1,9 +1,129 @@
 {
   "version": 1,
-  "genere": "2026-12-02T15:53:57Z",
+  "genere": "2026-12-03T18:21:08Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_QUE_114",
+      "numero": "26_QUE_114",
+      "type": "Simple question",
+      "depose": "2026-12-02",
+      "titre": "Blocages de salaire appliqués en 2025",
+      "auteurs": [
+        {
+          "nom": "Jean-Claude Favre",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_113",
+      "numero": "26_QUE_113",
+      "type": "Simple question",
+      "depose": "2026-12-02",
+      "titre": "Augmentations supplémentaires concédées en 2025",
+      "auteurs": [
+        {
+          "nom": "Jean-Claude Favre",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_112",
+      "numero": "26_QUE_112",
+      "type": "Simple question",
+      "depose": "2026-12-02",
+      "titre": "Construction d'éventuelles nouvelles centrales nucléaires : stockage des déchets nucléaires dans le canton de Vaud?",
+      "auteurs": [
+        {
+          "nom": "Claire Richard",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_111",
+      "numero": "26_QUE_111",
+      "type": "Simple question",
+      "depose": "2026-12-02",
+      "titre": "Utiliser les forces vives des DAP(détachement d'appui) de nos villages lors de feux de fôret",
+      "auteurs": [
+        {
+          "nom": "Laurence Bassin",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_74",
+      "numero": "26_POS_74",
+      "type": "Postulat",
+      "depose": "2026-12-02",
+      "titre": "Publicité des lois, règlements, directives et des normes",
+      "auteurs": [
+        {
+          "nom": "Marc-Olivier Buffat",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_170",
+      "numero": "26_INT_170",
+      "type": "Interpellation",
+      "depose": "2026-12-02",
+      "titre": "Les pompes à chaleur méritent un coup d’accélérateur",
+      "auteurs": [
+        {
+          "nom": "Alberto Mocchi",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-02"
+      },
+      "derniere_etape": "2026-12-02",
+      "communes": []
+    },
     {
       "cle": "vd/26_QUE_110",
       "numero": "26_QUE_110",
@@ -327,7 +447,7 @@
       ],
       "nombre_auteurs": 4,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé pour suite du 1er débat",
         "date": "2026-12-02"
       },
       "derniere_etape": "2026-12-02",
@@ -351,7 +471,7 @@
       ],
       "nombre_auteurs": 4,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Non entrée en matière",
         "date": "2026-12-02"
       },
       "derniere_etape": "2026-12-02",
@@ -1206,7 +1326,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-02"
       },
       "derniere_etape": "2026-12-02",
@@ -2253,7 +2373,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-02"
       },
       "derniere_etape": "2026-12-02",
@@ -2273,7 +2393,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-02"
       },
       "derniere_etape": "2026-12-02",

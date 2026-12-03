@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-02T15:54:06Z",
+  "genere": "2026-12-03T18:21:08Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8457,
+      "objets": 8463,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,129 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 719
+        "2026": 725
       },
       "recents": [
+        {
+          "cle": "vd/26_QUE_114",
+          "numero": "26_QUE_114",
+          "type": "Simple question",
+          "depose": "2026-12-02",
+          "titre": "Blocages de salaire appliqués en 2025",
+          "auteurs": [
+            {
+              "nom": "Jean-Claude Favre",
+              "parti": "V'L"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_113",
+          "numero": "26_QUE_113",
+          "type": "Simple question",
+          "depose": "2026-12-02",
+          "titre": "Augmentations supplémentaires concédées en 2025",
+          "auteurs": [
+            {
+              "nom": "Jean-Claude Favre",
+              "parti": "V'L"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_112",
+          "numero": "26_QUE_112",
+          "type": "Simple question",
+          "depose": "2026-12-02",
+          "titre": "Construction d'éventuelles nouvelles centrales nucléaires : stockage des déchets nucléaires dans le canton de Vaud?",
+          "auteurs": [
+            {
+              "nom": "Claire Richard",
+              "parti": "V'L"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_111",
+          "numero": "26_QUE_111",
+          "type": "Simple question",
+          "depose": "2026-12-02",
+          "titre": "Utiliser les forces vives des DAP(détachement d'appui) de nos villages lors de feux de fôret",
+          "auteurs": [
+            {
+              "nom": "Laurence Bassin",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_POS_74",
+          "numero": "26_POS_74",
+          "type": "Postulat",
+          "depose": "2026-12-02",
+          "titre": "Publicité des lois, règlements, directives et des normes",
+          "auteurs": [
+            {
+              "nom": "Marc-Olivier Buffat",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_INT_170",
+          "numero": "26_INT_170",
+          "type": "Interpellation",
+          "depose": "2026-12-02",
+          "titre": "Les pompes à chaleur méritent un coup d’accélérateur",
+          "auteurs": [
+            {
+              "nom": "Alberto Mocchi",
+              "parti": "VER"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-02"
+          },
+          "derniere_etape": "2026-12-02",
+          "communes": []
+        },
         {
           "cle": "vd/26_QUE_110",
           "numero": "26_QUE_110",
@@ -358,7 +478,7 @@
           ],
           "nombre_auteurs": 4,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyé pour suite du 1er débat",
             "date": "2026-12-02"
           },
           "derniere_etape": "2026-12-02",
@@ -382,7 +502,7 @@
           ],
           "nombre_auteurs": 4,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Non entrée en matière",
             "date": "2026-12-02"
           },
           "derniere_etape": "2026-12-02",
@@ -1120,8 +1240,8 @@
         }
       ],
       "seances": 733,
-      "prochaine_seance": "vd/2026-12-02",
-      "derniere_seance": "vd/2026-12-01"
+      "prochaine_seance": "vd/2026-12-08",
+      "derniere_seance": "vd/2026-12-02"
     },
     {
       "cle": "5586",
@@ -1321,46 +1441,6 @@
             {
               "nom": "Nicolas Hurni",
               "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "5586/Q26-015",
-          "numero": "Q26/015",
-          "type": "Question écrite",
-          "depose": "2026-11-18",
-          "titre": "Place de la Riponne - de l'ombre avant les grands travaux",
-          "auteurs": [
-            {
-              "nom": "Hadrien Buclin",
-              "parti": "EàG"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "5586/INT26-073",
-          "numero": "INT26/073",
-          "type": "Interpellation",
-          "depose": "2026-11-18",
-          "titre": "Réseaux sociaux, normes de genre et santé mentale des jeunes : quelle prévention à Lausanne ?",
-          "auteurs": [
-            {
-              "nom": "Valérie Zwahlen",
-              "parti": "SOC"
             }
           ],
           "nombre_auteurs": 1,
@@ -1715,35 +1795,10 @@
         "2022": 1,
         "2026": 16
       },
-      "recents": [
-        {
-          "cle": "5413/13-26",
-          "numero": "13-26",
-          "type": "Préavis",
-          "depose": "2026-11-18",
-          "titre": "Préavis n° 13/2026 de la Municipalité au Conseil communal relatif à la demande de crédit de construction pour la desserte interne de la zone industrielle Les Vernes",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5413/12-26",
-          "numero": "12-26",
-          "type": "Préavis",
-          "depose": "2026-11-18",
-          "titre": "Préavis n° 12/2026 de la Municipalité au Conseil communal relatif à la demande de crédit d’étude pour l’élaboration du plan d’affectation de la zone industrielle Les Vernes",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 4,
-      "prochaine_seance": "5413/2026-12-02",
-      "derniere_seance": "5413/2026-10-29"
+      "prochaine_seance": null,
+      "derniere_seance": "5413/2026-12-02"
     },
     {
       "cle": "5415",
