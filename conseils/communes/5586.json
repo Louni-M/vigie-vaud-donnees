@@ -1,8 +1,53 @@
 {
   "version": 1,
-  "genere": "2026-12-02T15:53:57Z",
+  "genere": "2026-12-04T09:50:21Z",
   "commune": 5586,
   "objets": [
+    {
+      "cle": "vd/24_MOT_46",
+      "numero": "24_MOT_46",
+      "type": "Motion",
+      "depose": "2024-11-19",
+      "titre": "Motion pour la réalisation d’un parking d’échange lors du prolongement du tramway de Renens à Villars-Ste-Croix",
+      "auteurs": [
+        {
+          "nom": "Aurélien Demaurex",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": [
+        {
+          "ofs": 5591,
+          "origine": "titre"
+        },
+        {
+          "ofs": 5651,
+          "origine": "titre"
+        },
+        {
+          "ofs": 5586,
+          "origine": "document"
+        },
+        {
+          "ofs": 5624,
+          "origine": "document"
+        },
+        {
+          "ofs": 5583,
+          "origine": "document"
+        },
+        {
+          "ofs": 5635,
+          "origine": "document"
+        }
+      ]
+    },
     {
       "cle": "vd/26_QUE_107",
       "numero": "26_QUE_107",
@@ -173,51 +218,6 @@
       "communes": [
         {
           "ofs": 5586,
-          "origine": "document"
-        }
-      ]
-    },
-    {
-      "cle": "vd/24_MOT_46",
-      "numero": "24_MOT_46",
-      "type": "Motion",
-      "depose": "2024-11-19",
-      "titre": "Motion pour la réalisation d’un parking d’échange lors du prolongement du tramway de Renens à Villars-Ste-Croix",
-      "auteurs": [
-        {
-          "nom": "Aurélien Demaurex",
-          "parti": "V'L"
-        }
-      ],
-      "nombre_auteurs": 1,
-      "statut": {
-        "libelle": "Renvoyé par manque de temps",
-        "date": "2026-11-10"
-      },
-      "derniere_etape": "2026-11-10",
-      "communes": [
-        {
-          "ofs": 5591,
-          "origine": "titre"
-        },
-        {
-          "ofs": 5651,
-          "origine": "titre"
-        },
-        {
-          "ofs": 5586,
-          "origine": "document"
-        },
-        {
-          "ofs": 5624,
-          "origine": "document"
-        },
-        {
-          "ofs": 5583,
-          "origine": "document"
-        },
-        {
-          "ofs": 5635,
           "origine": "document"
         }
       ]
@@ -65591,7 +65591,7 @@
           "parti": "AdC"
         },
         {
-          "nom": "Maystre T.",
+          "nom": "Pascale Manzini",
           "parti": null
         }
       ],
