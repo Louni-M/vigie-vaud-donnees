@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-02T15:53:57Z",
+  "genere": "2026-12-05T09:55:09Z",
   "conseil": "5586",
   "annee": 2026,
   "objets": [
@@ -4892,6 +4892,26 @@
         "date": "2026-03-17"
       },
       "derniere_etape": "2026-03-17",
+      "communes": []
+    },
+    {
+      "cle": "5586/CA26-003",
+      "numero": "CA26/003",
+      "type": "Compte d’attente",
+      "depose": "2026-01-23",
+      "titre": "Requalification de l'avenue du Chablais - 152672",
+      "auteurs": [
+        {
+          "nom": "Eliane Aubert",
+          "parti": null
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Répondu",
+        "date": "2026-11-27"
+      },
+      "derniere_etape": "2026-11-27",
       "communes": []
     },
     {

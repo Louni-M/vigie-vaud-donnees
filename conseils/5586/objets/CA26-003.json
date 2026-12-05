@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "genere": "2026-12-05T09:55:09Z",
+  "id": 345437,
+  "numero": "CA26/003",
+  "type": "Compte d’attente",
+  "statut": {
+    "libelle": "Répondu",
+    "date": "2026-11-27"
+  },
+  "depose": "2026-01-23",
+  "titre": "Requalification de l'avenue du Chablais - 152672",
+  "contributeurs": [
+    {
+      "nom": "Eliane Aubert",
+      "parti": null,
+      "role": "Auteur",
+      "sorte": "personne"
+    }
+  ],
+  "etapes": [
+    {
+      "date": "2026-01-23",
+      "libelle": "Déposé"
+    },
+    {
+      "date": "2026-11-27",
+      "libelle": "Répondu"
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Communication au CC signée",
+      "date": null,
+      "lien": "https://www.lausanne.ch/apps/agir/affaire/doc/c5/c5b0a8ab8d4346aaa005603f57903277.pdf"
+    }
+  ],
+  "lien": "https://www.lausanne.ch/apps/agir/affaire/ac/a473308014ce4071852810e993fa28ac.htm",
+  "communes": []
+}
