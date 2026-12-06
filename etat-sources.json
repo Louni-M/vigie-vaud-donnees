@@ -1,52 +1,52 @@
 {
   "version": 1,
-  "genere": "2026-12-05T18:48:07Z",
+  "genere": "2026-12-06T00:58:59Z",
   "sources": {
     "camac-permis": {
       "etat": "en_panne",
       "depuis": "2026-11-30T11:48:57Z",
-      "derniere_sonde": "2026-12-05T18:48:07Z",
+      "derniere_sonde": "2026-12-06T00:58:59Z",
       "dernier_succes": "2026-11-30T02:14:04Z",
-      "echecs_consecutifs": 10,
+      "echecs_consecutifs": 11,
       "motif": "HTTP 404"
     },
     "dgmr-restrictions": {
       "etat": "en_panne",
       "depuis": "2026-11-30T11:48:58Z",
-      "derniere_sonde": "2026-12-05T18:48:09Z",
+      "derniere_sonde": "2026-12-06T00:59:00Z",
       "dernier_succes": "2026-11-30T02:14:05Z",
-      "echecs_consecutifs": 10,
+      "echecs_consecutifs": 11,
       "motif": "HTTP 404"
     },
     "openparldata-vd": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:03Z",
-      "derniere_sonde": "2026-12-05T18:48:10Z",
-      "dernier_succes": "2026-12-05T18:48:10Z",
+      "derniere_sonde": "2026-12-06T00:59:01Z",
+      "dernier_succes": "2026-12-06T00:59:01Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5586": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-05T18:48:11Z",
-      "dernier_succes": "2026-12-05T18:48:11Z",
+      "derniere_sonde": "2026-12-06T00:59:01Z",
+      "dernier_succes": "2026-12-06T00:59:01Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5938": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-05T18:48:12Z",
-      "dernier_succes": "2026-12-05T18:48:12Z",
+      "derniere_sonde": "2026-12-06T00:59:01Z",
+      "dernier_succes": "2026-12-06T00:59:01Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "site-5414": {
       "etat": "disponible",
       "depuis": "2026-10-24T13:35:59Z",
-      "derniere_sonde": "2026-12-05T18:48:23Z",
-      "dernier_succes": "2026-12-05T18:48:23Z",
+      "derniere_sonde": "2026-12-06T00:59:11Z",
+      "dernier_succes": "2026-12-06T00:59:11Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
@@ -409,13 +409,6 @@
       "dernier_succes": "2026-12-05T09:49:49Z",
       "echecs_consecutifs": 0,
       "motif": null
-    }
-  },
-  "reseaux": {
-    "195.65.10.0/24": {
-      "depuis": "2026-12-05T18:53:22Z",
-      "jusqu_a": null,
-      "motif": "délai dépassé"
     }
   }
 }
