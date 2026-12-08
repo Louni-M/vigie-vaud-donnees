@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-07T23:00:26Z",
+  "genere": "2026-12-08T08:21:57Z",
   "conseils": [
     {
       "cle": "vd",
@@ -1903,13 +1903,62 @@
         "preavis",
         "seances"
       ],
-      "objets": 3,
+      "objets": 7,
       "objets_par_annee": {
-        "2026": 3
+        "2026": 7
       },
-      "recents": [],
-      "seances": 3,
-      "prochaine_seance": null,
+      "recents": [
+        {
+          "cle": "5636/08-2026",
+          "numero": "08-2026",
+          "type": "Préavis",
+          "depose": "2026-12-14",
+          "titre": "Préavis relatif à la détermination de plafonds d'endettement et de rsiques pour cautionnement pour la législature 2026-2031",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5636/07-2026",
+          "numero": "07-2026",
+          "type": "Préavis",
+          "depose": "2026-12-14",
+          "titre": "Préavis relatif au règlement du fonds pour les rénovation visant le maintien de la valeur des immeubles communaux du patrimoine financier",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5636/06-2026",
+          "numero": "06-2026",
+          "type": "Préavis",
+          "depose": "2026-12-14",
+          "titre": "Préavis relatif au budget 2027",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5636/05-2026",
+          "numero": "05-2026",
+          "type": "Préavis",
+          "depose": "2026-12-14",
+          "titre": "Préavis relatif à l'attribution des compétences municipales à la Municipalité pour la législaure 2026-2031",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
+      "seances": 4,
+      "prochaine_seance": "5636/2026-12-14",
       "derniere_seance": "5636/2026-09-28"
     },
     {
