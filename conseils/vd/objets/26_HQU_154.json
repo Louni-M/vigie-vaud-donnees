@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "genere": "2026-12-04T09:50:21Z",
+  "genere": "2026-12-09T19:06:15Z",
   "id": 344988,
   "numero": "26_HQU_154",
   "type": "Question orale",
   "statut": {
-    "libelle": "A l'ordre du jour",
+    "libelle": "Terminée",
     "date": "2026-12-08"
   },
   "depose": "2026-12-01",
@@ -30,6 +30,10 @@
     {
       "date": "2026-12-08",
       "libelle": "A l'ordre du jour"
+    },
+    {
+      "date": "2026-12-08",
+      "libelle": "Liquidé"
     }
   ],
   "documents": [],

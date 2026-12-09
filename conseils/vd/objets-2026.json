@@ -1,9 +1,29 @@
 {
   "version": 1,
-  "genere": "2026-12-04T09:50:21Z",
+  "genere": "2026-12-09T19:06:15Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_POS_75",
+      "numero": "26_POS_75",
+      "type": "Postulat",
+      "depose": "2026-12-08",
+      "titre": "Projets ferroviaires : pour une ambition et une vision intercantonale",
+      "auteurs": [
+        {
+          "nom": "David Vogel",
+          "parti": "V'L"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
     {
       "cle": "vd/26_PAR_32",
       "numero": "26_PAR_32",
@@ -14,6 +34,46 @@
         {
           "nom": "Céline Misiego",
           "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-09"
+      },
+      "derniere_etape": "2026-12-09",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_86",
+      "numero": "26_MOT_86",
+      "type": "Motion",
+      "depose": "2026-12-08",
+      "titre": "Pour un nettoyage des bateaux qui freine la propagation de la moule Quagga et des espèces invasives",
+      "auteurs": [
+        {
+          "nom": "Elodie Lopez",
+          "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_171",
+      "numero": "26_INT_171",
+      "type": "Interpellation",
+      "depose": "2026-12-08",
+      "titre": "Fermeture du Grand-Pont à la circulation automobile : quels impacts au-delà des frontières lausannoises ?",
+      "auteurs": [
+        {
+          "nom": "Florence Bettschart-Narbel",
+          "parti": "PLR"
         }
       ],
       "nombre_auteurs": 1,
@@ -118,7 +178,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -138,7 +198,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -343,7 +403,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -363,7 +423,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -383,7 +443,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -403,7 +463,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -443,7 +503,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -468,9 +528,9 @@
       "nombre_auteurs": 4,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {
@@ -511,7 +571,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -531,7 +591,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -551,7 +611,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -571,7 +631,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -591,7 +651,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -611,7 +671,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -631,7 +691,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -651,7 +711,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -671,7 +731,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -691,7 +751,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -711,7 +771,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -731,7 +791,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -751,7 +811,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -771,7 +831,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -791,7 +851,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -811,7 +871,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Terminée",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -1347,9 +1407,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": [
         {
           "ofs": 5713,
@@ -1367,9 +1427,13 @@
         {
           "nom": "Séverine Graff",
           "parti": "SOC"
+        },
+        {
+          "nom": "Felix Stürner",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-24"
@@ -1387,9 +1451,13 @@
         {
           "nom": "Nicolas Suter",
           "parti": "PLR"
+        },
+        {
+          "nom": "Pierre-Alain Favrod",
+          "parti": "UDC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-24"
@@ -1437,9 +1505,13 @@
         {
           "nom": "Valentin Christe",
           "parti": "UDC"
+        },
+        {
+          "nom": "Thanh-My Tran-Nhu",
+          "parti": "SOC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-24"
@@ -1457,9 +1529,13 @@
         {
           "nom": "Pierre Conscience",
           "parti": "EP"
+        },
+        {
+          "nom": "Sylvie Pittet Blanchette",
+          "parti": "SOC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-24"
@@ -1716,9 +1792,13 @@
         {
           "nom": "Cloé Baudet Pointet",
           "parti": "V'L"
+        },
+        {
+          "nom": "Florence Gross",
+          "parti": "PLR"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -1736,9 +1816,13 @@
         {
           "nom": "Mathilde Marendaz",
           "parti": "EP"
+        },
+        {
+          "nom": "Géraldine Dubuis",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -1781,9 +1865,13 @@
         {
           "nom": "Joëlle Minacci",
           "parti": "EP"
+        },
+        {
+          "nom": "Felix Stürner",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -1826,9 +1914,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {
@@ -1846,9 +1934,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": [
         {
           "ofs": 5855,
@@ -2033,9 +2121,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": [
         {
           "ofs": 5410,
@@ -2213,9 +2301,13 @@
         {
           "nom": "Amélie Cherbuin",
           "parti": "SOC"
+        },
+        {
+          "nom": "Laurence Cretegny",
+          "parti": "PLR"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-10"
@@ -2394,9 +2486,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {
@@ -2414,9 +2506,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {
@@ -2429,9 +2521,13 @@
         {
           "nom": "Rebecca Joly",
           "parti": "VER"
+        },
+        {
+          "nom": "Felix Stürner",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-10"
@@ -8370,9 +8466,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": [
         {
           "ofs": 5414,
@@ -11888,9 +11984,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {
@@ -13632,9 +13728,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": []
     },
     {

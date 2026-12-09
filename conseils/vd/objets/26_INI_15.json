@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-11T06:49:33Z",
+  "genere": "2026-12-09T19:06:15Z",
   "id": 342406,
   "numero": "26_INI_15",
   "type": "Initiative",
@@ -15,6 +15,12 @@
       "nom": "Rebecca Joly",
       "parti": "VER",
       "role": "Auteur",
+      "sorte": "personne"
+    },
+    {
+      "nom": "Felix Stürner",
+      "parti": "VER",
+      "role": "Rapporteur(s) de commission",
       "sorte": "personne"
     }
   ],

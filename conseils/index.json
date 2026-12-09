@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-09T05:07:05Z",
+  "genere": "2026-12-09T19:06:15Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8464,
+      "objets": 8467,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,29 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 726
+        "2026": 729
       },
       "recents": [
+        {
+          "cle": "vd/26_POS_75",
+          "numero": "26_POS_75",
+          "type": "Postulat",
+          "depose": "2026-12-08",
+          "titre": "Projets ferroviaires : pour une ambition et une vision intercantonale",
+          "auteurs": [
+            {
+              "nom": "David Vogel",
+              "parti": "V'L"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-08"
+          },
+          "derniere_etape": "2026-12-08",
+          "communes": []
+        },
         {
           "cle": "vd/26_PAR_32",
           "numero": "26_PAR_32",
@@ -45,6 +65,46 @@
             {
               "nom": "Céline Misiego",
               "parti": "EP"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_86",
+          "numero": "26_MOT_86",
+          "type": "Motion",
+          "depose": "2026-12-08",
+          "titre": "Pour un nettoyage des bateaux qui freine la propagation de la moule Quagga et des espèces invasives",
+          "auteurs": [
+            {
+              "nom": "Elodie Lopez",
+              "parti": "EP"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-08"
+          },
+          "derniere_etape": "2026-12-08",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_INT_171",
+          "numero": "26_INT_171",
+          "type": "Interpellation",
+          "depose": "2026-12-08",
+          "titre": "Fermeture du Grand-Pont à la circulation automobile : quels impacts au-delà des frontières lausannoises ?",
+          "auteurs": [
+            {
+              "nom": "Florence Bettschart-Narbel",
+              "parti": "PLR"
             }
           ],
           "nombre_auteurs": 1,
@@ -149,7 +209,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -169,7 +229,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -374,7 +434,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -394,7 +454,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -414,7 +474,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -434,7 +494,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -474,7 +534,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -499,9 +559,9 @@
           "nombre_auteurs": 4,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-08"
+            "date": "2026-12-09"
           },
-          "derniere_etape": "2026-12-08",
+          "derniere_etape": "2026-12-09",
           "communes": []
         },
         {
@@ -542,7 +602,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -562,7 +622,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -582,7 +642,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -602,7 +662,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -622,7 +682,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -642,7 +702,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -662,7 +722,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -682,7 +742,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -702,7 +762,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -722,7 +782,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -742,7 +802,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -762,7 +822,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -782,7 +842,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -802,7 +862,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -822,7 +882,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -842,7 +902,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Terminée",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",

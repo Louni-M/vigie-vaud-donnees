@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-25T13:06:30Z",
+  "genere": "2026-12-09T19:06:15Z",
   "id": 343402,
   "numero": "26_POS_64",
   "type": "Postulat",
@@ -15,6 +15,12 @@
       "nom": "Séverine Graff",
       "parti": "SOC",
       "role": "Auteur",
+      "sorte": "personne"
+    },
+    {
+      "nom": "Felix Stürner",
+      "parti": "VER",
+      "role": "Rapporteur(s) de commission",
       "sorte": "personne"
     }
   ],

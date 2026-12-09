@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-07T09:06:31Z",
+  "genere": "2026-12-09T19:06:15Z",
   "commune": 5586,
   "objets": [
     {
@@ -18,9 +18,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
-      "derniere_etape": "2026-12-08",
+      "derniere_etape": "2026-12-09",
       "communes": [
         {
           "ofs": 5591,
@@ -182,9 +182,13 @@
         {
           "nom": "Mathilde Marendaz",
           "parti": "EP"
+        },
+        {
+          "nom": "Géraldine Dubuis",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -12868,7 +12872,7 @@
       "titre": "Politique socio-éducative, bilan actuel et vision d'avenir",
       "auteurs": [
         {
-          "nom": "Laurence Cretegny",
+          "nom": "Donzé M",
           "parti": null
         },
         {
@@ -65591,7 +65595,7 @@
           "parti": "AdC"
         },
         {
-          "nom": "Maystre T.",
+          "nom": "Pascale Manzini",
           "parti": null
         }
       ],
