@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-08T08:21:57Z",
+  "genere": "2026-12-09T05:07:05Z",
   "conseils": [
     {
       "cle": "vd",
@@ -847,421 +847,11 @@
           },
           "derniere_etape": "2026-12-08",
           "communes": []
-        },
-        {
-          "cle": "vd/26_POS_69",
-          "numero": "26_POS_69",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Tu seras viril mon kid ... Et cela va coûter cher à notre société !",
-          "auteurs": [
-            {
-              "nom": "Géraldine Dubuis",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_POS_68",
-          "numero": "26_POS_68",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Un observatoire cantonal des violences sexistes et sexuelles",
-          "auteurs": [
-            {
-              "nom": "Joëlle Minacci",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_POS_67",
-          "numero": "26_POS_67",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Terre-Sainte : la sécurité de la population, une priorité qui appelle des réponses",
-          "auteurs": [
-            {
-              "nom": "Pierre-André Romanens",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_PAR_16",
-          "numero": "26_PAR_16",
-          "type": "Recours de compétence",
-          "depose": "2026-11-24",
-          "titre": "Rapport annuel 2025 de la commission interparlementaire de contrôle de la Convention scolaire romande (CIP CSR)",
-          "auteurs": [
-            {
-              "nom": "David Vogel",
-              "parti": "V'L"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Traité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_MOT_84",
-          "numero": "26_MOT_84",
-          "type": "Motion",
-          "depose": "2026-11-24",
-          "titre": "La santé des enfants ne doit pas être sacrifiée aux achats alimentaires impulsifs",
-          "auteurs": [
-            {
-              "nom": "Yannick Maury",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_LEG_128",
-          "numero": "26_LEG_128",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Sur la dissolution de la fraction de commune du Hameau de La Coudre",
-          "auteurs": [
-            {
-              "nom": "Yves Paccaud",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_LEG_127",
-          "numero": "26_LEG_127",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Sur la dissolution de la fraction de commune du Village Le Séchey",
-          "auteurs": [
-            {
-              "nom": "Yves Paccaud",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_LEG_1",
-          "numero": "26_LEG_1",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Crédit-cadre (2026-2030) de CHF 6'500'000 pour financer les acquisitions de moyens d'enseignement pour la formation professionnelle dans l'enseignement postobligatoire",
-          "auteurs": [
-            {
-              "nom": "Sylvie Pittet Blanchette",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_166",
-          "numero": "26_INT_166",
-          "type": "Interpellation",
-          "depose": "2026-11-24",
-          "titre": "L'État peut-il accélérer les mesures visant à rendre les établissements scolaires yverdonnois conformes sur le plan sanitaire ?",
-          "auteurs": [
-            {
-              "nom": "Mathilde Marendaz",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_165",
-          "numero": "26_INT_165",
-          "type": "Interpellation",
-          "depose": "2026-11-24",
-          "titre": "Analyser des effets réels des investissements Chek jusqu'en 2026",
-          "auteurs": [
-            {
-              "nom": "Didier Lohri",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_164",
-          "numero": "26_INT_164",
-          "type": "Interpellation",
-          "depose": "2026-11-24",
-          "titre": "Gaz lacrymogènes et risques sanitaires : suspendre leur utilisation tant que leur innocuité n’est pas établie !",
-          "auteurs": [
-            {
-              "nom": "Mathilde Marendaz",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_163",
-          "numero": "26_INT_163",
-          "type": "Interpellation",
-          "depose": "2026-11-24",
-          "titre": "Manosphère : une sphère d'influence qui inquiète",
-          "auteurs": [
-            {
-              "nom": "Valérie Zonca",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INI_19",
-          "numero": "26_INI_19",
-          "type": "Initiative",
-          "depose": "2026-11-24",
-          "titre": "Pour un soutien Vaudois à l'utilisation temporaire de la bande d'arrêt d'urgence entre Nyon et le Vengeron",
-          "auteurs": [
-            {
-              "nom": "Pierre-André Romanens",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-01"
-          },
-          "derniere_etape": "2026-12-01",
-          "communes": [
-            {
-              "ofs": 5724,
-              "origine": "titre"
-            }
-          ]
-        },
-        {
-          "cle": "vd/25_RAP_29",
-          "numero": "25_RAP_29",
-          "type": "Rapport",
-          "depose": "2026-11-24",
-          "titre": "Rapport du Conseil d'Etat au Grand Conseil sur le programme pluriannuel des investissements (PPI) des établissements de la Fédération des hôpitaux vaudois (FHV) – période 2023-2027",
-          "auteurs": [
-            {
-              "nom": "Sylvie Podio",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyé par manque de temps",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/25_LEG_66",
-          "numero": "25_LEG_66",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Ordonnant la suspension du traitement de l’initiative « Pour un congé parental vaudois »",
-          "auteurs": [
-            {
-              "nom": "Thanh-My Tran-Nhu",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyé par manque de temps",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/25_LEG_141",
-          "numero": "25_LEG_141",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Accordant au Conseil d'État un crédit-cadre de CHF 16'582'000.- pour financer le premier cycle des travaux d’assainissement des infrastructures routières, d’évacuation des eaux et d’éclairage public du campus de l’Université de Lausanne à partir de 2026",
-          "auteurs": [
-            {
-              "nom": "Yannick Maury",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/24_RAP_23",
-          "numero": "24_RAP_23",
-          "type": "Rapport",
-          "depose": "2026-11-24",
-          "titre": "Rapport du Conseil d'Etat au Grand Conseil sur le Postulat Florence Gross et consorts - La région Lausannoise n'aurait-elle pas besoin d'un hôpital de ville?",
-          "auteurs": [
-            {
-              "nom": "Sylvie Podio",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyé par manque de temps",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/24_LEG_83",
-          "numero": "24_LEG_83",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Accordant au Conseil d'Etat un crédit-cadre de CHF 14'150'000.- pour financer le sixième cycle de travaux de rénovation des bâtiments de l’Université de Lausanne à partir de 2025",
-          "auteurs": [
-            {
-              "nom": "Sébastien Kessler",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "vd/24_LEG_190",
-          "numero": "24_LEG_190",
-          "type": "Décret/Loi",
-          "depose": "2026-11-24",
-          "titre": "Exposé des motifs et projet de décret sur le Plan d'intentions cantonal 2025-2028 des Hautes écoles vaudoises de type HES",
-          "auteurs": [
-            {
-              "nom": "Sylvie Pittet Blanchette",
-              "parti": "SOC"
-            },
-            {
-              "nom": "Jacques-André Haury",
-              "parti": "V'L"
-            }
-          ],
-          "nombre_auteurs": 2,
-          "statut": {
-            "libelle": "Adopté",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": [
-            {
-              "ofs": 5586,
-              "origine": "document"
-            },
-            {
-              "ofs": 5938,
-              "origine": "document"
-            },
-            {
-              "ofs": 5582,
-              "origine": "document"
-            },
-            {
-              "ofs": 5627,
-              "origine": "document"
-            },
-            {
-              "ofs": 5489,
-              "origine": "document"
-            }
-          ]
         }
       ],
       "seances": 734,
-      "prochaine_seance": "vd/2026-12-08",
-      "derniere_seance": "vd/2026-12-02"
+      "prochaine_seance": "vd/2026-12-09",
+      "derniere_seance": "vd/2026-12-08"
     },
     {
       "cle": "5586",
@@ -1330,91 +920,11 @@
           },
           "derniere_etape": "2026-11-27",
           "communes": []
-        },
-        {
-          "cle": "5586/POS26-133",
-          "numero": "POS26/133",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Un soutien de la Ville pour la maison de naissance Eden",
-          "auteurs": [
-            {
-              "nom": "Hadrien Buclin",
-              "parti": "EàG"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "5586/POS26-132",
-          "numero": "POS26/132",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Un mémorial des droits humains et des droits des peuples à Lausanne",
-          "auteurs": [
-            {
-              "nom": "Mountazar Jaffar",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "5586/POS26-131",
-          "numero": "POS26/131",
-          "type": "Postulat",
-          "depose": "2026-11-24",
-          "titre": "Pour une Commission lausannoise pour l'intégration aux compétences élargies, mieux dotées et plus visible",
-          "auteurs": [
-            {
-              "nom": "Yusuf Kulmiye",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
-        },
-        {
-          "cle": "5586/INT26-069",
-          "numero": "INT26/069",
-          "type": "Interpellation",
-          "depose": "2026-11-24",
-          "titre": "Santé mentale des jeunes à Lausanne : prestations, collaborations et angles morts",
-          "auteurs": [
-            {
-              "nom": "Yusuf Kulmiye",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-11-24"
-          },
-          "derniere_etape": "2026-11-24",
-          "communes": []
         }
       ],
       "seances": 379,
-      "prochaine_seance": "5586/2026-12-08",
-      "derniere_seance": "5586/2026-11-24"
+      "prochaine_seance": null,
+      "derniere_seance": "5586/2026-12-08"
     },
     {
       "cle": "5938",
@@ -1458,8 +968,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 7,
-      "prochaine_seance": "5458/2026-12-08",
-      "derniere_seance": "5458/2026-10-06"
+      "prochaine_seance": null,
+      "derniere_seance": "5458/2026-12-08"
     },
     {
       "cle": "5514",
@@ -1488,8 +998,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 81,
-      "prochaine_seance": "5523/2026-12-08",
-      "derniere_seance": "5523/2026-10-06"
+      "prochaine_seance": "5523/2027-03-09",
+      "derniere_seance": "5523/2026-12-08"
     },
     {
       "cle": "5607",
@@ -1600,8 +1110,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 2,
-      "prochaine_seance": "5674/2026-12-08",
-      "derniere_seance": "5674/2026-10-20"
+      "prochaine_seance": null,
+      "derniere_seance": "5674/2026-12-08"
     },
     {
       "cle": "5704",
@@ -1615,8 +1125,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 14,
-      "prochaine_seance": "5704/2026-12-08",
-      "derniere_seance": "5704/2026-10-06"
+      "prochaine_seance": "5704/2027-03-16",
+      "derniere_seance": "5704/2026-12-08"
     },
     {
       "cle": "5712",
@@ -1720,8 +1230,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 239,
-      "prochaine_seance": "5892/2026-12-08",
-      "derniere_seance": "5892/2026-12-01"
+      "prochaine_seance": "5892/2027-01-26",
+      "derniere_seance": "5892/2026-12-08"
     },
     {
       "cle": "5401",
@@ -2531,8 +2041,8 @@
       },
       "recents": [],
       "seances": 6,
-      "prochaine_seance": "5861/2026-12-08",
-      "derniere_seance": "5861/2026-11-10"
+      "prochaine_seance": null,
+      "derniere_seance": "5861/2026-12-08"
     },
     {
       "cle": "5886",
