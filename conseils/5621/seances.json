@@ -1,6 +1,51 @@
 {
   "version": 1,
-  "genere": "2026-11-09T20:52:55Z",
+  "genere": "2026-12-09T19:06:28Z",
   "conseil": "5621",
-  "seances": []
+  "seances": [
+    {
+      "cle": "5621/2026-10-06",
+      "date": "2026-10-06",
+      "points": 0,
+      "documents": [
+        {
+          "titre": "2026-02 préavis arrêté d'imposition 2027 et annexe",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1111"
+        },
+        {
+          "titre": "extrait preavis 2026-02",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1112"
+        },
+        {
+          "titre": "Préavis 2026-03-indemnités autorités communales 2026-2031",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1113"
+        }
+      ]
+    },
+    {
+      "cle": "5621/2026-06-23",
+      "date": "2026-06-23",
+      "points": 0,
+      "documents": [
+        {
+          "titre": "2026-01 préavis Comptes 2025 avec annexes",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1109"
+        },
+        {
+          "titre": "rapport de gestion 2025",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1110"
+        },
+        {
+          "titre": "PV séance CG du 23.06.2026",
+          "date": null,
+          "lien": "https://www.aclens.ch/n1114"
+        }
+      ]
+    }
+  ]
 }
