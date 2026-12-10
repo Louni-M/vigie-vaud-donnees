@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-10T08:25:36Z",
+  "genere": "2026-12-10T08:25:46Z",
   "conseils": [
     {
       "cle": "vd",
@@ -1837,14 +1837,51 @@
         "preavis",
         "seances"
       ],
-      "objets": 5,
+      "objets": 8,
       "objets_par_annee": {
-        "2026": 5
+        "2026": 8
       },
-      "recents": [],
-      "seances": 2,
+      "recents": [
+        {
+          "cle": "5723/08_2026",
+          "numero": "08 2026",
+          "type": "Préavis",
+          "depose": "2026-12-09",
+          "titre": ".pdf",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5723/07_2026",
+          "numero": "07 2026",
+          "type": "Préavis",
+          "depose": "2026-12-09",
+          "titre": ".pdf",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5723/06_2026",
+          "numero": "06 2026",
+          "type": "Préavis",
+          "depose": "2026-12-09",
+          "titre": ".pdf",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
+      "seances": 3,
       "prochaine_seance": null,
-      "derniere_seance": "5723/2026-10-07"
+      "derniere_seance": "5723/2026-12-09"
     },
     {
       "cle": "5728",
