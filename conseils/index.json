@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-10T08:25:46Z",
+  "genere": "2026-12-11T02:03:28Z",
   "conseils": [
     {
       "cle": "vd",
@@ -998,8 +998,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 261,
-      "prochaine_seance": "5938/2026-12-10",
-      "derniere_seance": "5938/2026-12-03"
+      "prochaine_seance": null,
+      "derniere_seance": "5938/2026-12-10"
     },
     {
       "cle": "5414",
@@ -1013,8 +1013,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 38,
-      "prochaine_seance": "5414/2026-12-10",
-      "derniere_seance": "5414/2026-11-05"
+      "prochaine_seance": null,
+      "derniere_seance": "5414/2026-12-10"
     },
     {
       "cle": "5458",
@@ -1080,8 +1080,8 @@
       },
       "recents": [],
       "seances": 30,
-      "prochaine_seance": "5607/2026-12-10",
-      "derniere_seance": "5607/2026-10-01"
+      "prochaine_seance": "5607/2027-03-11",
+      "derniere_seance": "5607/2026-12-10"
     },
     {
       "cle": "5634",
@@ -1215,8 +1215,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 52,
-      "prochaine_seance": "5749/2026-12-10",
-      "derniere_seance": "5749/2026-10-29"
+      "prochaine_seance": null,
+      "derniere_seance": "5749/2026-12-10"
     },
     {
       "cle": "5764",
@@ -1308,8 +1308,8 @@
       },
       "recents": [],
       "seances": 6,
-      "prochaine_seance": "5401/2026-12-10",
-      "derniere_seance": "5401/2026-10-29"
+      "prochaine_seance": null,
+      "derniere_seance": "5401/2026-12-10"
     },
     {
       "cle": "5413",
@@ -1372,8 +1372,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 2,
-      "prochaine_seance": "5474/2026-12-10",
-      "derniere_seance": "5474/2026-09-08"
+      "prochaine_seance": null,
+      "derniere_seance": "5474/2026-12-10"
     },
     {
       "cle": "5497",
@@ -1427,8 +1427,8 @@
         }
       ],
       "seances": 3,
-      "prochaine_seance": "5497/2026-12-10",
-      "derniere_seance": "5497/2026-10-08"
+      "prochaine_seance": null,
+      "derniere_seance": "5497/2026-12-10"
     },
     {
       "cle": "5585",
@@ -1825,8 +1825,8 @@
       "objets_par_annee": {},
       "recents": [],
       "seances": 4,
-      "prochaine_seance": "5719/2026-12-10",
-      "derniere_seance": "5719/2026-10-08"
+      "prochaine_seance": null,
+      "derniere_seance": "5719/2026-12-10"
     },
     {
       "cle": "5723",
@@ -2177,14 +2177,49 @@
         "objets",
         "seances"
       ],
-      "objets": 30,
+      "objets": 32,
       "objets_par_annee": {
-        "2026": 30
+        "2026": 32
       },
-      "recents": [],
+      "recents": [
+        {
+          "cle": "5886/47-2026",
+          "numero": "47/2026",
+          "type": "Préavis",
+          "depose": "2026-12-02",
+          "titre": "relatif à l’octroi d’un crédit d’investissement du patrimoine administratif de CHF 347’000.- TTC au maximum pour la participation financière de la Commune de Montreux au projet de renouvellement du passage supérieur de la rue d’Etraz réalisé par les CFF",
+          "auteurs": [
+            {
+              "nom": "Municipalité",
+              "parti": null
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5886/46-2026",
+          "numero": "46/2026",
+          "type": "Préavis",
+          "depose": "2026-12-02",
+          "titre": "relatif à l’octroi d’un crédit d’investissement du patrimoine administratif de CHF 595’000.- TTC au maximum, sous déduction des subventions à recevoir, pour la rénovation du parquet de la salle Omnisports du Pierrier à Clarens",
+          "auteurs": [
+            {
+              "nom": "Municipalité",
+              "parti": null
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
       "seances": 7,
-      "prochaine_seance": "5886/2026-12-10",
-      "derniere_seance": "5886/2026-12-09"
+      "prochaine_seance": null,
+      "derniere_seance": "5886/2026-12-10"
     },
     {
       "cle": "5890",
