@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "genere": "2026-12-05T09:55:09Z",
+  "genere": "2026-12-11T18:22:21Z",
   "id": 345437,
   "numero": "CA26/003",
   "type": "Compte d’attente",
   "statut": {
-    "libelle": "Répondu",
-    "date": "2026-11-27"
+    "libelle": "Décision : Prend acte",
+    "date": "2026-12-08"
   },
   "depose": "2026-01-23",
   "titre": "Requalification de l'avenue du Chablais - 152672",
@@ -26,6 +26,10 @@
     {
       "date": "2026-11-27",
       "libelle": "Répondu"
+    },
+    {
+      "date": "2026-12-08",
+      "libelle": "Décision : Prend acte"
     }
   ],
   "documents": [

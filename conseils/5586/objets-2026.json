@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-05T09:55:09Z",
+  "genere": "2026-12-11T18:22:21Z",
   "conseil": "5586",
   "annee": 2026,
   "objets": [
@@ -18,7 +18,67 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
+        "libelle": "Décision : Renvoi en Municipalité",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
+    {
+      "cle": "5586/INT26-078",
+      "numero": "INT26/078",
+      "type": "Interpellation",
+      "depose": "2026-12-08",
+      "titre": "Le vrai prix du gaz - disperser les foules et abîmer nos corps",
+      "auteurs": [
+        {
+          "nom": "Sarah Neumann",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
         "libelle": "Déposé",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
+    {
+      "cle": "5586/INT26-077",
+      "numero": "INT26/077",
+      "type": "Interpellation",
+      "depose": "2026-12-08",
+      "titre": "Panique et gaz lacrymogènes pour réprimer des manifestant·es mineur·es, à Lausanne, quelle proportionnalité ?",
+      "auteurs": [
+        {
+          "nom": "Manon Zecca",
+          "parti": "EàG"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Déposé",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
+      "communes": []
+    },
+    {
+      "cle": "5586/INT26-075",
+      "numero": "INT26/075",
+      "type": "Interpellation",
+      "depose": "2026-12-08",
+      "titre": "Avions plus bas au-dessus de Lausanne. Quelle défense pour les habitant.ex.s de la ville ?",
+      "auteurs": [
+        {
+          "nom": "Ariane Baud",
+          "parti": "EàG"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Décision : Renvoi en Municipalité",
         "date": "2026-12-08"
       },
       "derniere_etape": "2026-12-08",
@@ -38,10 +98,10 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Déposé",
-        "date": "2026-11-27"
+        "libelle": "Décision : Renvoi en Municipalité",
+        "date": "2026-12-08"
       },
-      "derniere_etape": "2026-11-27",
+      "derniere_etape": "2026-12-08",
       "communes": []
     },
     {
@@ -129,7 +189,7 @@
       "numero": "POS26/136",
       "type": "Postulat",
       "depose": "2026-11-23",
-      "titre": "\"Des places d'intervention pour celles et ceux qui réparent la ville\"",
+      "titre": "Des places d'intervention pour celles et ceux qui réparent la ville",
       "auteurs": [
         {
           "nom": "Mountazar Jaffar",
@@ -138,10 +198,10 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Déposé",
-        "date": "2026-11-23"
+        "libelle": "Décision : Renvoi en Municipalité",
+        "date": "2026-12-08"
       },
-      "derniere_etape": "2026-11-23",
+      "derniere_etape": "2026-12-08",
       "communes": []
     },
     {
@@ -158,10 +218,10 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Déposé",
-        "date": "2026-11-20"
+        "libelle": "Décision : Renvoi en Municipalité",
+        "date": "2026-12-08"
       },
-      "derniere_etape": "2026-11-20",
+      "derniere_etape": "2026-12-08",
       "communes": []
     },
     {
@@ -872,6 +932,26 @@
         "date": "2026-10-06"
       },
       "derniere_etape": "2026-10-06",
+      "communes": []
+    },
+    {
+      "cle": "5586/COMC26-107",
+      "numero": "COMC26/107",
+      "type": "Divers",
+      "depose": "2026-10-05",
+      "titre": "Annonce de dépassement du crédit cadre d'investissement - Modernisation et extension des réseaux informatiques pédagogiques dans les bâtiments scolaires et équipement des classes en affichage numérique frontal",
+      "auteurs": [
+        {
+          "nom": "Muriel Testuz",
+          "parti": null
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "Décision : Prend acte",
+        "date": "2026-12-08"
+      },
+      "derniere_etape": "2026-12-08",
       "communes": []
     },
     {
@@ -4908,10 +4988,10 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Répondu",
-        "date": "2026-11-27"
+        "libelle": "Décision : Prend acte",
+        "date": "2026-12-08"
       },
-      "derniere_etape": "2026-11-27",
+      "derniere_etape": "2026-12-08",
       "communes": []
     },
     {

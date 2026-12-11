@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-11T02:03:28Z",
+  "genere": "2026-12-11T18:22:21Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8467,
+      "objets": 8472,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,109 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 729
+        "2026": 734
       },
       "recents": [
+        {
+          "cle": "vd/26_RES_10",
+          "numero": "26_RES_10",
+          "type": "Résolution",
+          "depose": "2026-12-09",
+          "titre": "Le Grand Conseil vaudois demande au Conseil d'État de défendre sans réserve le renforcement de l'axe ferroviaire Lausanne–Genève auprès du Conseil fédéral",
+          "auteurs": [
+            {
+              "nom": "Alexandre Berthoud",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_126",
+          "numero": "26_QUE_126",
+          "type": "Simple question",
+          "depose": "2026-12-09",
+          "titre": "Consommation propre : la protection des données a-t-elle bon dos ?",
+          "auteurs": [
+            {
+              "nom": "Henri Klunge",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_125",
+          "numero": "26_QUE_125",
+          "type": "Simple question",
+          "depose": "2026-12-09",
+          "titre": "Quel congé maternité pour les femmes titulaires de CDD auxiliaires?",
+          "auteurs": [
+            {
+              "nom": "Muriel Thalmann",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_87",
+          "numero": "26_MOT_87",
+          "type": "Motion",
+          "depose": "2026-12-09",
+          "titre": "Pour une augmentation de la taxe sur les boissons alcooliques étrangères",
+          "auteurs": [
+            {
+              "nom": "Kilian Duggan",
+              "parti": "VER"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_INT_172",
+          "numero": "26_INT_172",
+          "type": "Interpellation",
+          "depose": "2026-12-09",
+          "titre": "Maison de l’Élysée : un joyau patrimonial qui pourrait aussi contribuer à l’équilibre des finances cantonales ?",
+          "auteurs": [
+            {
+              "nom": "David Raedler",
+              "parti": "VER"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-09"
+          },
+          "derniere_etape": "2026-12-09",
+          "communes": []
+        },
         {
           "cle": "vd/26_POS_75",
           "numero": "26_POS_75",
@@ -69,7 +169,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Traité",
             "date": "2026-12-09"
           },
           "derniere_etape": "2026-12-09",
@@ -558,7 +658,7 @@
           ],
           "nombre_auteurs": 4,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyé pour suite du 1er débat",
             "date": "2026-12-09"
           },
           "derniere_etape": "2026-12-09",
@@ -922,7 +1022,7 @@
         "objets",
         "seances"
       ],
-      "objets": 1625,
+      "objets": 1629,
       "objets_par_annee": {
         "2010": 1,
         "2013": 1,
@@ -938,7 +1038,7 @@
         "2023": 252,
         "2024": 235,
         "2025": 289,
-        "2026": 261
+        "2026": 265
       },
       "recents": [
         {
@@ -955,7 +1055,67 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
+            "libelle": "Décision : Renvoi en Municipalité",
+            "date": "2026-12-08"
+          },
+          "derniere_etape": "2026-12-08",
+          "communes": []
+        },
+        {
+          "cle": "5586/INT26-078",
+          "numero": "INT26/078",
+          "type": "Interpellation",
+          "depose": "2026-12-08",
+          "titre": "Le vrai prix du gaz - disperser les foules et abîmer nos corps",
+          "auteurs": [
+            {
+              "nom": "Sarah Neumann",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
             "libelle": "Déposé",
+            "date": "2026-12-08"
+          },
+          "derniere_etape": "2026-12-08",
+          "communes": []
+        },
+        {
+          "cle": "5586/INT26-077",
+          "numero": "INT26/077",
+          "type": "Interpellation",
+          "depose": "2026-12-08",
+          "titre": "Panique et gaz lacrymogènes pour réprimer des manifestant·es mineur·es, à Lausanne, quelle proportionnalité ?",
+          "auteurs": [
+            {
+              "nom": "Manon Zecca",
+              "parti": "EàG"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "Déposé",
+            "date": "2026-12-08"
+          },
+          "derniere_etape": "2026-12-08",
+          "communes": []
+        },
+        {
+          "cle": "5586/INT26-075",
+          "numero": "INT26/075",
+          "type": "Interpellation",
+          "depose": "2026-12-08",
+          "titre": "Avions plus bas au-dessus de Lausanne. Quelle défense pour les habitant.ex.s de la ville ?",
+          "auteurs": [
+            {
+              "nom": "Ariane Baud",
+              "parti": "EàG"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "Décision : Renvoi en Municipalité",
             "date": "2026-12-08"
           },
           "derniere_etape": "2026-12-08",
@@ -975,16 +1135,16 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "Déposé",
-            "date": "2026-11-27"
+            "libelle": "Décision : Renvoi en Municipalité",
+            "date": "2026-12-08"
           },
-          "derniere_etape": "2026-11-27",
+          "derniere_etape": "2026-12-08",
           "communes": []
         }
       ],
-      "seances": 379,
+      "seances": 380,
       "prochaine_seance": null,
-      "derniere_seance": "5586/2026-12-08"
+      "derniere_seance": "5586/2026-12-09"
     },
     {
       "cle": "5938",
