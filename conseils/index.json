@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-13T15:10:23Z",
+  "genere": "2026-12-14T10:18:15Z",
   "conseils": [
     {
       "cle": "vd",
@@ -1633,18 +1633,6 @@
           "communes": []
         },
         {
-          "cle": "5636/07-2026",
-          "numero": "07-2026",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis relatif au règlement du fonds pour les rénovation visant le maintien de la valeur des immeubles communaux du patrimoine financier",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
           "cle": "5636/06-2026",
           "numero": "06-2026",
           "type": "Préavis",
@@ -1667,11 +1655,23 @@
           "statut": null,
           "derniere_etape": null,
           "communes": []
+        },
+        {
+          "cle": "5636/07-2026",
+          "numero": "07-2026",
+          "type": "Préavis",
+          "depose": "2026-12-07",
+          "titre": "Préavis relatif règlement du fonds pour les rénovations visant le maintien de la valeur des immeubles communaux du patrimoine financier",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
         }
       ],
-      "seances": 4,
+      "seances": 5,
       "prochaine_seance": "5636/2026-12-14",
-      "derniere_seance": "5636/2026-09-28"
+      "derniere_seance": "5636/2026-12-07"
     },
     {
       "cle": "5639",
