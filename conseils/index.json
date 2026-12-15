@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-14T23:32:30Z",
+  "genere": "2026-12-15T17:11:20Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8472,
+      "objets": 8473,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,24 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 734
+        "2026": 735
       },
       "recents": [
+        {
+          "cle": "vd/V_14.12.2026",
+          "numero": "V 14.12.2026",
+          "type": "Consultation",
+          "depose": "2026-12-14",
+          "titre": "Réforme du financement uniforme des soins (EFAS): avant-projet de loi d’application",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": {
+            "libelle": "Réforme du financement uniforme des soins (EFAS): avant-projet de loi d’application",
+            "date": "2027-01-31"
+          },
+          "derniere_etape": "2027-01-31",
+          "communes": []
+        },
         {
           "cle": "vd/26_RES_10",
           "numero": "26_RES_10",
