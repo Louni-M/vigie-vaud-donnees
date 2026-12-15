@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-15T17:11:20Z",
+  "genere": "2026-12-15T17:11:31Z",
   "conseils": [
     {
       "cle": "vd",
@@ -1807,13 +1807,26 @@
         "preavis",
         "seances"
       ],
-      "objets": 11,
+      "objets": 12,
       "objets_par_annee": {
-        "2026": 11
+        "2026": 12
       },
-      "recents": [],
-      "seances": 2,
-      "prochaine_seance": null,
+      "recents": [
+        {
+          "cle": "5707/15-25",
+          "numero": "15/25",
+          "type": "Préavis",
+          "depose": "2026-12-16",
+          "titre": "Budget 2027",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
+      "seances": 3,
+      "prochaine_seance": "5707/2026-12-16",
       "derniere_seance": "5707/2026-10-07"
     },
     {
@@ -1897,9 +1910,9 @@
           "communes": []
         }
       ],
-      "seances": 2,
+      "seances": 3,
       "prochaine_seance": null,
-      "derniere_seance": "5715/2026-09-24"
+      "derniere_seance": "5715/2026-12-10"
     },
     {
       "cle": "5717",
@@ -2083,14 +2096,27 @@
         "preavis",
         "seances"
       ],
-      "objets": 11,
+      "objets": 12,
       "objets_par_annee": {
-        "2026": 11
+        "2026": 12
       },
-      "recents": [],
-      "seances": 1,
+      "recents": [
+        {
+          "cle": "5798/13-2026",
+          "numero": "13-2026",
+          "type": "Préavis",
+          "depose": "2026-12-07",
+          "titre": "Budget 2027",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
+      "seances": 2,
       "prochaine_seance": null,
-      "derniere_seance": "5798/2026-06-15"
+      "derniere_seance": "5798/2026-10-26"
     },
     {
       "cle": "5799",

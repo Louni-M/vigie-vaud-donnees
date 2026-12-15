@@ -1,11 +1,18 @@
 {
   "version": 1,
-  "genere": "2026-11-09T20:52:55Z",
+  "genere": "2026-12-15T17:11:31Z",
   "id": null,
   "date": "2026-10-29",
   "nom": "Séance du 29 octobre 2026",
   "lien": "https://www.roche-vd.ch/conseilcommunal/public/ordredujour/?ID=80",
   "ordre_du_jour": [
+    {
+      "numero": null,
+      "titre": "Procès verbaux / Avis referendum / Annexes",
+      "categorie": null,
+      "resultat": null,
+      "objet": null
+    },
     {
       "numero": null,
       "titre": "Motion",
@@ -43,6 +50,11 @@
     }
   ],
   "documents": [
+    {
+      "titre": "attach_file",
+      "date": null,
+      "lien": "https://www.roche-vd.ch/conseilcommunal/download.asp?d=947"
+    },
     {
       "titre": "attach_file",
       "date": null,

@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "genere": "2026-11-09T20:52:55Z",
+  "genere": "2026-12-15T17:11:31Z",
   "conseil": "5715",
   "seances": [
+    {
+      "cle": "5715/2026-12-10",
+      "date": "2026-12-10",
+      "points": 0,
+      "documents": [
+        {
+          "titre": "Extrait des décisions",
+          "date": "2026-12-10",
+          "lien": "https://www.duillier.ch/n1516"
+        }
+      ]
+    },
     {
       "cle": "5715/2026-09-24",
       "date": "2026-09-24",
@@ -12,6 +24,11 @@
           "titre": "Extrait des décisions",
           "date": "2026-09-24",
           "lien": "https://www.duillier.ch/n1483"
+        },
+        {
+          "titre": "Procès-verbal",
+          "date": "2026-09-24",
+          "lien": "https://www.duillier.ch/n1520"
         }
       ]
     },

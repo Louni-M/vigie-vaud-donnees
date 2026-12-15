@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "genere": "2026-11-10T11:55:45Z",
+  "genere": "2026-12-15T17:11:31Z",
   "conseil": "5798",
   "seances": [
+    {
+      "cle": "5798/2026-10-26",
+      "date": "2026-10-26",
+      "points": 0,
+      "documents": [
+        {
+          "titre": "Procès-verbal",
+          "date": "2026-10-26",
+          "lien": "https://www.ropraz.ch/n1266"
+        }
+      ]
+    },
     {
       "cle": "5798/2026-06-15",
       "date": "2026-06-15",
