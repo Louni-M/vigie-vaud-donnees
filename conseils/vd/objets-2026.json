@@ -1,9 +1,149 @@
 {
   "version": 1,
-  "genere": "2026-12-15T17:11:20Z",
+  "genere": "2026-12-17T07:27:33Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_QUE_128",
+      "numero": "26_QUE_128",
+      "type": "Simple question",
+      "depose": "2026-12-15",
+      "titre": "Préparations propres des drogueries : à quand la simplification administrative ?",
+      "auteurs": [
+        {
+          "nom": "Quentin Racine",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_127",
+      "numero": "26_QUE_127",
+      "type": "Simple question",
+      "depose": "2026-12-15",
+      "titre": "Inscrire une formation obligatoire sur l’égalité dans la formation initiale des enseignant·es",
+      "auteurs": [
+        {
+          "nom": "Céline Misiego",
+          "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_88",
+      "numero": "26_MOT_88",
+      "type": "Motion",
+      "depose": "2026-12-15",
+      "titre": "Modification de la LVLEI",
+      "auteurs": [
+        {
+          "nom": "Cédric Weissert",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_176",
+      "numero": "26_INT_176",
+      "type": "Interpellation",
+      "depose": "2026-12-15",
+      "titre": "Protection de l'enfance dans la Broye : évitons les ruptures de suivis en cas de changement de canton !",
+      "auteurs": [
+        {
+          "nom": "Sébastien Pedroli",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_175",
+      "numero": "26_INT_175",
+      "type": "Interpellation",
+      "depose": "2026-12-15",
+      "titre": "Loi sur l’appui au développement économique (LADE), des financements qui questionnent…",
+      "auteurs": [
+        {
+          "nom": "Denis Corboz",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_174",
+      "numero": "26_INT_174",
+      "type": "Interpellation",
+      "depose": "2026-12-15",
+      "titre": "13e rente AVS : quelles conséquences fiscales et sociales pour les retraités vaudois ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Berthoud",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_173",
+      "numero": "26_INT_173",
+      "type": "Interpellation",
+      "depose": "2026-12-15",
+      "titre": "Coûts à l'assurance maladie des sans papiers",
+      "auteurs": [
+        {
+          "nom": "Cédric Weissert",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-15"
+      },
+      "derniere_etape": "2026-12-15",
+      "communes": []
+    },
     {
       "cle": "vd/V_14.12.2026",
       "numero": "V 14.12.2026",
@@ -17,7 +157,24 @@
         "date": "2027-01-31"
       },
       "derniere_etape": "2027-01-31",
-      "communes": []
+      "communes": [
+        {
+          "ofs": 5890,
+          "origine": "document"
+        },
+        {
+          "ofs": 5642,
+          "origine": "document"
+        },
+        {
+          "ofs": 5724,
+          "origine": "document"
+        },
+        {
+          "ofs": 5586,
+          "origine": "document"
+        }
+      ]
     },
     {
       "cle": "vd/26_RES_10",
@@ -34,9 +191,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -94,9 +251,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -113,7 +270,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-15"
       },
       "derniere_etape": "2026-12-15",
@@ -134,9 +291,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -173,7 +330,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-15"
       },
       "derniere_etape": "2026-12-15",
@@ -193,7 +350,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-15"
       },
       "derniere_etape": "2026-12-15",
@@ -629,7 +786,7 @@
       "numero": "26_LEG_95",
       "type": "Décret/Loi",
       "depose": "2026-12-01",
-      "titre": "Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027",
+      "titre": "EMPD (suite du 2e débat; majorité absolue requise) Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027",
       "auteurs": [
         {
           "nom": "Stéphane Balet",
@@ -643,9 +800,9 @@
       "nombre_auteurs": 4,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -1522,9 +1679,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": [
         {
           "ofs": 5713,
@@ -2029,9 +2186,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -2049,9 +2206,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": [
         {
           "ofs": 5855,
@@ -2236,9 +2393,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": [
         {
           "ofs": 5410,
@@ -2601,9 +2758,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -2621,9 +2778,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -8581,9 +8738,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": [
         {
           "ofs": 5414,
@@ -12099,9 +12256,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {
@@ -13843,9 +14000,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-16",
       "communes": []
     },
     {

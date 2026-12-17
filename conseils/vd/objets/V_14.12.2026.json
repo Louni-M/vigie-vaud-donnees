@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-15T17:11:20Z",
+  "genere": "2026-12-17T07:27:33Z",
   "id": 345835,
   "numero": "V 14.12.2026",
   "type": "Consultation",
@@ -94,5 +94,22 @@
     }
   ],
   "lien": "https://www.vd.ch/actualites/consultations/",
-  "communes": []
+  "communes": [
+    {
+      "ofs": 5890,
+      "origine": "document"
+    },
+    {
+      "ofs": 5642,
+      "origine": "document"
+    },
+    {
+      "ofs": 5724,
+      "origine": "document"
+    },
+    {
+      "ofs": 5586,
+      "origine": "document"
+    }
+  ]
 }
