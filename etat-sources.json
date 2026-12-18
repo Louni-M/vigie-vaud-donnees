@@ -421,10 +421,10 @@
     "polcant-incidents": {
       "etat": "disponible",
       "depuis": "2026-12-14T10:18:03Z",
-      "derniere_sonde": "2026-12-18T08:57:58Z",
+      "derniere_sonde": "2026-12-18T15:52:18Z",
       "dernier_succes": "2026-12-18T08:57:58Z",
-      "echecs_consecutifs": 0,
-      "motif": null
+      "echecs_consecutifs": 1,
+      "motif": "délai dépassé"
     }
   },
   "reseaux": {
