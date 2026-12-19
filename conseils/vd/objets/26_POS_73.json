@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-09T19:06:15Z",
+  "genere": "2026-12-19T11:09:00Z",
   "id": 345003,
   "numero": "26_POS_73",
   "type": "Postulat",
@@ -15,6 +15,12 @@
       "nom": "Jean-Luc Bezençon",
       "parti": "PLR",
       "role": "Auteur",
+      "sorte": "personne"
+    },
+    {
+      "nom": "Pierre-Alain Favrod",
+      "parti": "UDC",
+      "role": "Rapporteur(s) de commission",
       "sorte": "personne"
     }
   ],

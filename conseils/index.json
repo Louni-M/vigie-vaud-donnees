@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-17T23:08:39Z",
+  "genere": "2026-12-19T11:09:00Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8480,
+      "objets": 8487,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,149 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 742
+        "2026": 749
       },
       "recents": [
+        {
+          "cle": "vd/26_PAR_27",
+          "numero": "26_PAR_27",
+          "type": "Recours de compétence",
+          "depose": "2026-12-22",
+          "titre": "Élection complémentaire d’un-e juge suppléant-e au Tribunal cantonal - Législature 2025-2029",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_PAR_26",
+          "numero": "26_PAR_26",
+          "type": "Recours de compétence",
+          "depose": "2026-12-22",
+          "titre": "Élection complémentaire de deux juges à 80% à 100% au Tribunal cantonal - Législature 2025-2029",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_129",
+          "numero": "26_QUE_129",
+          "type": "Simple question",
+          "depose": "2026-12-16",
+          "titre": "Qu'en est-il du principe de subsidiarité (art. 2, al. 1, lettre f) LADE qui définit le cadre des aides accordées dans le cadre de la LADE",
+          "auteurs": [
+            {
+              "nom": "Muriel Thalmann",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-16"
+          },
+          "derniere_etape": "2026-12-16",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_POS_76",
+          "numero": "26_POS_76",
+          "type": "Postulat",
+          "depose": "2026-12-16",
+          "titre": "Valeur du point tarifaire des physiothérapeutes Vaudois",
+          "auteurs": [
+            {
+              "nom": "Thierry Schneiter",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_91",
+          "numero": "26_MOT_91",
+          "type": "Motion",
+          "depose": "2026-12-16",
+          "titre": "Réaffectation des bandes d’arrêt d’urgence : accélérer leur déploiement sur le réseau autoroutier vaudois",
+          "auteurs": [
+            {
+              "nom": "Xavier de Haller",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_90",
+          "numero": "26_MOT_90",
+          "type": "Motion",
+          "depose": "2026-12-16",
+          "titre": "Pour une prise en compte des critères de durabilité dans toutes les aides au développement économique",
+          "auteurs": [
+            {
+              "nom": "Rebecca Joly",
+              "parti": "VER"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_89",
+          "numero": "26_MOT_89",
+          "type": "Motion",
+          "depose": "2026-12-16",
+          "titre": "Décret \"Tourisme durable et quatre saisons\"",
+          "auteurs": [
+            {
+              "nom": "Jean-Marc Udriot",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
         {
           "cle": "vd/26_QUE_128",
           "numero": "26_QUE_128",
@@ -90,9 +230,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-15",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -110,9 +250,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-15",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -130,9 +270,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-15",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -150,9 +290,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-15",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -170,9 +310,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-15",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -222,9 +362,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-16"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-16",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -282,9 +422,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-16"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-16",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {
@@ -322,9 +462,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-16"
+            "date": "2026-12-22"
           },
-          "derniere_etape": "2026-12-16",
+          "derniere_etape": "2026-12-22",
           "communes": []
         },
         {

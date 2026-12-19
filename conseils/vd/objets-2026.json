@@ -1,9 +1,149 @@
 {
   "version": 1,
-  "genere": "2026-12-17T07:27:33Z",
+  "genere": "2026-12-19T11:09:00Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_PAR_27",
+      "numero": "26_PAR_27",
+      "type": "Recours de compétence",
+      "depose": "2026-12-22",
+      "titre": "Élection complémentaire d’un-e juge suppléant-e au Tribunal cantonal - Législature 2025-2029",
+      "auteurs": [
+        {
+          "nom": "Nicolas Bolay",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_PAR_26",
+      "numero": "26_PAR_26",
+      "type": "Recours de compétence",
+      "depose": "2026-12-22",
+      "titre": "Élection complémentaire de deux juges à 80% à 100% au Tribunal cantonal - Législature 2025-2029",
+      "auteurs": [
+        {
+          "nom": "Nicolas Bolay",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_129",
+      "numero": "26_QUE_129",
+      "type": "Simple question",
+      "depose": "2026-12-16",
+      "titre": "Qu'en est-il du principe de subsidiarité (art. 2, al. 1, lettre f) LADE qui définit le cadre des aides accordées dans le cadre de la LADE",
+      "auteurs": [
+        {
+          "nom": "Muriel Thalmann",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-16"
+      },
+      "derniere_etape": "2026-12-16",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_POS_76",
+      "numero": "26_POS_76",
+      "type": "Postulat",
+      "depose": "2026-12-16",
+      "titre": "Valeur du point tarifaire des physiothérapeutes Vaudois",
+      "auteurs": [
+        {
+          "nom": "Thierry Schneiter",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_91",
+      "numero": "26_MOT_91",
+      "type": "Motion",
+      "depose": "2026-12-16",
+      "titre": "Réaffectation des bandes d’arrêt d’urgence : accélérer leur déploiement sur le réseau autoroutier vaudois",
+      "auteurs": [
+        {
+          "nom": "Xavier de Haller",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_90",
+      "numero": "26_MOT_90",
+      "type": "Motion",
+      "depose": "2026-12-16",
+      "titre": "Pour une prise en compte des critères de durabilité dans toutes les aides au développement économique",
+      "auteurs": [
+        {
+          "nom": "Rebecca Joly",
+          "parti": "VER"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_89",
+      "numero": "26_MOT_89",
+      "type": "Motion",
+      "depose": "2026-12-16",
+      "titre": "Décret \"Tourisme durable et quatre saisons\"",
+      "auteurs": [
+        {
+          "nom": "Jean-Marc Udriot",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
     {
       "cle": "vd/26_QUE_128",
       "numero": "26_QUE_128",
@@ -59,9 +199,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -79,9 +219,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -99,9 +239,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -119,9 +259,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -139,9 +279,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-15"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-15",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -191,9 +331,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -251,9 +391,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -291,9 +431,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -446,9 +586,13 @@
         {
           "nom": "Marc-Olivier Buffat",
           "parti": "PLR"
+        },
+        {
+          "nom": "Thanh-My Tran-Nhu",
+          "parti": "SOC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
@@ -671,9 +815,13 @@
         {
           "nom": "Jean-Luc Bezençon",
           "parti": "PLR"
+        },
+        {
+          "nom": "Pierre-Alain Favrod",
+          "parti": "UDC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
@@ -691,9 +839,13 @@
         {
           "nom": "Anna Perret",
           "parti": "VER"
+        },
+        {
+          "nom": "Géraldine Dubuis",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
@@ -711,9 +863,13 @@
         {
           "nom": "Yannick Maury",
           "parti": "VER"
+        },
+        {
+          "nom": "Thanh-My Tran-Nhu",
+          "parti": "SOC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
@@ -731,9 +887,13 @@
         {
           "nom": "Sergei Aschwanden",
           "parti": "PLR"
+        },
+        {
+          "nom": "Sylvie Pittet Blanchette",
+          "parti": "SOC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-08"
@@ -786,7 +946,7 @@
       "numero": "26_LEG_95",
       "type": "Décret/Loi",
       "depose": "2026-12-01",
-      "titre": "EMPD (suite du 2e débat; majorité absolue requise) Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027",
+      "titre": "Exposé des motifs et projets de budgets - des charges et des revenus de fonctionnement de l'Etat de Vaud pour l'année 2027 - d'investissement pour l'année 2027",
       "auteurs": [
         {
           "nom": "Stéphane Balet",
@@ -800,9 +960,9 @@
       "nombre_auteurs": 4,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -1239,9 +1399,13 @@
         {
           "nom": "Yannick Maury",
           "parti": "VER"
+        },
+        {
+          "nom": "Géraldine Dubuis",
+          "parti": "VER"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
@@ -1399,9 +1563,13 @@
         {
           "nom": "Pierre-André Romanens",
           "parti": "PLR"
+        },
+        {
+          "nom": "Pierre-Alain Favrod",
+          "parti": "UDC"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-12-01"
@@ -1679,9 +1847,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": [
         {
           "ofs": 5713,
@@ -1825,9 +1993,13 @@
         {
           "nom": "David Raedler",
           "parti": "VER"
+        },
+        {
+          "nom": "Olivier Petermann",
+          "parti": "PLR"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-24"
@@ -2044,9 +2216,13 @@
         {
           "nom": "Valérie Zonca",
           "parti": "VER"
+        },
+        {
+          "nom": "Claire Richard",
+          "parti": "V'L"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -2161,9 +2337,13 @@
         {
           "nom": "Ariane Morin",
           "parti": "VER"
+        },
+        {
+          "nom": "Laurence Cretegny",
+          "parti": "PLR"
         }
       ],
-      "nombre_auteurs": 1,
+      "nombre_auteurs": 2,
       "statut": {
         "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
@@ -2185,7 +2365,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -2205,7 +2385,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -2392,7 +2572,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -2758,9 +2938,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -2778,9 +2958,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-16"
+        "date": "2026-12-22"
       },
-      "derniere_etape": "2026-12-16",
+      "derniere_etape": "2026-12-22",
       "communes": []
     },
     {
@@ -8737,7 +8917,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -12255,7 +12435,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -13999,7 +14179,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",

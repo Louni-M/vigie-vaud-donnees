@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-18T09:19:03Z",
+  "genere": "2026-12-19T11:09:00Z",
   "id": 342887,
   "numero": "26_MOT_79",
   "type": "Motion",
@@ -15,6 +15,12 @@
       "nom": "Ariane Morin",
       "parti": "VER",
       "role": "Auteur",
+      "sorte": "personne"
+    },
+    {
+      "nom": "Laurence Cretegny",
+      "parti": "PLR",
+      "role": "Rapporteur(s) de commission",
       "sorte": "personne"
     }
   ],

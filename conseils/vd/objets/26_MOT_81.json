@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-25T13:06:30Z",
+  "genere": "2026-12-19T11:09:00Z",
   "id": 343396,
   "numero": "26_MOT_81",
   "type": "Motion",
@@ -15,6 +15,12 @@
       "nom": "David Raedler",
       "parti": "VER",
       "role": "Auteur",
+      "sorte": "personne"
+    },
+    {
+      "nom": "Olivier Petermann",
+      "parti": "PLR",
+      "role": "Rapporteur(s) de commission",
       "sorte": "personne"
     }
   ],
