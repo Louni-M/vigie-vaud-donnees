@@ -426,5 +426,12 @@
       "echecs_consecutifs": 0,
       "motif": null
     }
+  },
+  "reseaux": {
+    "195.65.10.0/24": {
+      "depuis": "2026-12-20T02:00:15Z",
+      "jusqu_a": null,
+      "motif": "délai dépassé"
+    }
   }
 }
