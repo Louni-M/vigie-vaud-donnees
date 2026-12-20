@@ -426,5 +426,12 @@
       "echecs_consecutifs": 1,
       "motif": "HTTP 403"
     }
+  },
+  "reseaux": {
+    "195.65.10.0/24": {
+      "depuis": "2026-12-20T18:59:56Z",
+      "jusqu_a": null,
+      "motif": "délai dépassé"
+    }
   }
 }
