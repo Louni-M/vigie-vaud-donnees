@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-11-10T19:49:08Z",
+  "genere": "2026-12-22T20:53:03Z",
   "conseil": "5643",
   "seances": [
     {
@@ -39,6 +39,11 @@
       "points": 0
     },
     {
+      "cle": "5643/2027-02-18",
+      "date": "2027-02-18T20:00",
+      "points": 0
+    },
+    {
       "cle": "5643/2027-01-28",
       "date": "2027-01-28T20:00",
       "points": 0
@@ -46,7 +51,29 @@
     {
       "cle": "5643/2026-12-03",
       "date": "2026-12-03T20:00",
-      "points": 0
+      "points": 0,
+      "documents": [
+        {
+          "titre": "1. Ordre du jour CC du 03.12.2026",
+          "date": null,
+          "lien": "https://www.preverenges.ch/_doc/7392499"
+        },
+        {
+          "titre": "2. 10-26 Demande de crédit CHF 17'000'000.- pour la construction d'un bâtiment parascolaire",
+          "date": null,
+          "lien": "https://www.preverenges.ch/_doc/7404544"
+        },
+        {
+          "titre": "3. Décision du CC 3.12.26",
+          "date": null,
+          "lien": "https://www.preverenges.ch/_doc/7404547"
+        },
+        {
+          "titre": "4. PV 29.10.26 approuvé le 3.12.26",
+          "date": null,
+          "lien": "https://www.preverenges.ch/_doc/7404550"
+        }
+      ]
     },
     {
       "cle": "5643/2026-10-29",

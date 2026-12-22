@@ -1,8 +1,13 @@
 {
   "version": 1,
-  "genere": "2026-11-25T13:06:43Z",
+  "genere": "2026-12-22T20:53:03Z",
   "conseil": "5704",
   "seances": [
+    {
+      "cle": "5704/2027-06-29",
+      "date": "2027-06-29T20:00",
+      "points": 0
+    },
     {
       "cle": "5704/2027-03-16",
       "date": "2027-03-16T20:00",
@@ -52,6 +57,16 @@
           "titre": "OJ séance du 8.12.2026",
           "date": null,
           "lien": "https://www.begnins.ch/_doc/7372180"
+        },
+        {
+          "titre": "Rapport CoFin Préavis n°12-2026",
+          "date": null,
+          "lien": "https://www.begnins.ch/_doc/7395151"
+        },
+        {
+          "titre": "Rapport CoFin Préavis n°13-2026",
+          "date": null,
+          "lien": "https://www.begnins.ch/_doc/7395154"
         }
       ]
     },
