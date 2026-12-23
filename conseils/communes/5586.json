@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-20T08:21:23Z",
+  "genere": "2026-12-23T08:00:26Z",
   "commune": 5586,
   "objets": [
     {
@@ -49,7 +49,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -247,7 +247,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -272,7 +272,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Renvoyée au Conseil d'Etat",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -65627,7 +65627,7 @@
           "parti": "AdC"
         },
         {
-          "nom": "Pascale Manzini",
+          "nom": "Maystre T.",
           "parti": null
         }
       ],
