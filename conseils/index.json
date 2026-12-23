@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-22T20:53:03Z",
+  "genere": "2026-12-23T01:26:27Z",
   "conseils": [
     {
       "cle": "vd",
@@ -446,91 +446,11 @@
           },
           "derniere_etape": "2026-12-15",
           "communes": []
-        },
-        {
-          "cle": "vd/26_POS_75",
-          "numero": "26_POS_75",
-          "type": "Postulat",
-          "depose": "2026-12-08",
-          "titre": "Projets ferroviaires : pour une ambition et une vision intercantonale",
-          "auteurs": [
-            {
-              "nom": "David Vogel",
-              "parti": "V'L"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_PAR_32",
-          "numero": "26_PAR_32",
-          "type": "Recours de compétence",
-          "depose": "2026-12-08",
-          "titre": "Rapport/préavis du Bureau du Grand Conseil et prestation de serment de [particulier]",
-          "auteurs": [
-            {
-              "nom": "Céline Misiego",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Traité",
-            "date": "2026-12-09"
-          },
-          "derniere_etape": "2026-12-09",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_MOT_86",
-          "numero": "26_MOT_86",
-          "type": "Motion",
-          "depose": "2026-12-08",
-          "titre": "Pour un nettoyage des bateaux qui freine la propagation de la moule Quagga et des espèces invasives",
-          "auteurs": [
-            {
-              "nom": "Elodie Lopez",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-15"
-          },
-          "derniere_etape": "2026-12-15",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_171",
-          "numero": "26_INT_171",
-          "type": "Interpellation",
-          "depose": "2026-12-08",
-          "titre": "Fermeture du Grand-Pont à la circulation automobile : quels impacts au-delà des frontières lausannoises ?",
-          "auteurs": [
-            {
-              "nom": "Florence Bettschart-Narbel",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-15"
-          },
-          "derniere_etape": "2026-12-15",
-          "communes": []
         }
       ],
       "seances": 734,
-      "prochaine_seance": "vd/2026-12-22",
-      "derniere_seance": "vd/2026-12-16"
+      "prochaine_seance": "vd/2027-01-12",
+      "derniere_seance": "vd/2026-12-22"
     },
     {
       "cle": "5586",
@@ -559,88 +479,7 @@
         "2025": 289,
         "2026": 265
       },
-      "recents": [
-        {
-          "cle": "5586/POS26-138",
-          "numero": "POS26/138",
-          "type": "Postulat",
-          "depose": "2026-12-08",
-          "titre": "Un métier qui a du chien",
-          "auteurs": [
-            {
-              "nom": "Ilias Panchard",
-              "parti": "V"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-12-08"
-          },
-          "derniere_etape": "2026-12-08",
-          "communes": []
-        },
-        {
-          "cle": "5586/INT26-078",
-          "numero": "INT26/078",
-          "type": "Interpellation",
-          "depose": "2026-12-08",
-          "titre": "Le vrai prix du gaz - disperser les foules et abîmer nos corps",
-          "auteurs": [
-            {
-              "nom": "Sarah Neumann",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Déposé",
-            "date": "2026-12-08"
-          },
-          "derniere_etape": "2026-12-08",
-          "communes": []
-        },
-        {
-          "cle": "5586/INT26-077",
-          "numero": "INT26/077",
-          "type": "Interpellation",
-          "depose": "2026-12-08",
-          "titre": "Panique et gaz lacrymogènes pour réprimer des manifestant·es mineur·es, à Lausanne, quelle proportionnalité ?",
-          "auteurs": [
-            {
-              "nom": "Manon Zecca",
-              "parti": "EàG"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Déposé",
-            "date": "2026-12-08"
-          },
-          "derniere_etape": "2026-12-08",
-          "communes": []
-        },
-        {
-          "cle": "5586/INT26-075",
-          "numero": "INT26/075",
-          "type": "Interpellation",
-          "depose": "2026-12-08",
-          "titre": "Avions plus bas au-dessus de Lausanne. Quelle défense pour les habitant.ex.s de la ville ?",
-          "auteurs": [
-            {
-              "nom": "Ariane Baud",
-              "parti": "EàG"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Décision : Renvoi en Municipalité",
-            "date": "2026-12-08"
-          },
-          "derniere_etape": "2026-12-08",
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 380,
       "prochaine_seance": null,
       "derniere_seance": "5586/2026-12-09"
@@ -1590,32 +1429,7 @@
       "objets_par_annee": {
         "2026": 13
       },
-      "recents": [
-        {
-          "cle": "5861/2026-2031-10",
-          "numero": "2026-2031-10",
-          "type": "Préavis",
-          "depose": "2026-12-08",
-          "titre": "Fixation des plafonds d'endettement et de risque pour cautionnements pour la législature 2026-2031",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5861/2026-2031-02",
-          "numero": "2026-2031-02",
-          "type": "Préavis",
-          "depose": "2026-12-08",
-          "titre": "Demande de crédit de réalisation pour la mise en place d'horodateurs sur le domaine public communal - Augmentation des ETP de la Sécurité publique et du Service des finances - Règlement sur le stationnement privilégié des résidents et autres ayants droit",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 6,
       "prochaine_seance": null,
       "derniere_seance": "5861/2026-12-08"
