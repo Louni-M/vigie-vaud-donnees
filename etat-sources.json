@@ -1,60 +1,60 @@
 {
   "version": 1,
-  "genere": "2026-12-24T08:55:40Z",
+  "genere": "2026-12-24T16:33:11Z",
   "sources": {
     "camac-permis": {
       "etat": "disponible",
       "depuis": "2026-12-10T08:19:11Z",
-      "derniere_sonde": "2026-12-24T08:55:40Z",
-      "dernier_succes": "2026-12-24T08:55:40Z",
+      "derniere_sonde": "2026-12-24T16:33:11Z",
+      "dernier_succes": "2026-12-24T16:33:11Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "dgmr-restrictions": {
       "etat": "disponible",
       "depuis": "2026-12-10T08:19:13Z",
-      "derniere_sonde": "2026-12-24T08:55:42Z",
-      "dernier_succes": "2026-12-24T08:55:42Z",
+      "derniere_sonde": "2026-12-24T16:33:14Z",
+      "dernier_succes": "2026-12-24T16:33:14Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "transport-departs": {
       "etat": "disponible",
       "depuis": "2026-12-11T18:16:26Z",
-      "derniere_sonde": "2026-12-24T08:55:42Z",
-      "dernier_succes": "2026-12-24T08:55:42Z",
+      "derniere_sonde": "2026-12-24T16:33:14Z",
+      "dernier_succes": "2026-12-24T16:33:14Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-vd": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:03Z",
-      "derniere_sonde": "2026-12-24T08:55:42Z",
-      "dernier_succes": "2026-12-24T08:55:42Z",
+      "derniere_sonde": "2026-12-24T16:33:15Z",
+      "dernier_succes": "2026-12-24T16:33:15Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5586": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-24T08:55:43Z",
-      "dernier_succes": "2026-12-24T08:55:43Z",
+      "derniere_sonde": "2026-12-24T16:33:16Z",
+      "dernier_succes": "2026-12-24T16:33:16Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5938": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-24T08:55:43Z",
-      "dernier_succes": "2026-12-24T08:55:43Z",
+      "derniere_sonde": "2026-12-24T16:33:16Z",
+      "dernier_succes": "2026-12-24T16:33:16Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "site-5414": {
       "etat": "disponible",
       "depuis": "2026-12-23T21:22:06Z",
-      "derniere_sonde": "2026-12-24T08:55:51Z",
-      "dernier_succes": "2026-12-24T08:55:51Z",
+      "derniere_sonde": "2026-12-24T16:33:25Z",
+      "dernier_succes": "2026-12-24T16:33:25Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
@@ -69,10 +69,10 @@
     "site-5514": {
       "etat": "disponible",
       "depuis": "2026-12-20T18:54:43Z",
-      "derniere_sonde": "2026-12-24T08:57:34Z",
-      "dernier_succes": "2026-12-23T07:55:50Z",
-      "echecs_consecutifs": 1,
-      "motif": "délai dépassé"
+      "derniere_sonde": "2026-12-24T16:34:07Z",
+      "dernier_succes": "2026-12-24T16:34:07Z",
+      "echecs_consecutifs": 0,
+      "motif": null
     },
     "site-5523": {
       "etat": "disponible",
@@ -405,17 +405,17 @@
     "site-5886": {
       "etat": "disponible",
       "depuis": "2026-11-09T20:48:58Z",
-      "derniere_sonde": "2026-12-24T08:58:10Z",
-      "dernier_succes": "2026-12-23T15:50:50Z",
-      "echecs_consecutifs": 1,
-      "motif": "délai dépassé"
+      "derniere_sonde": "2026-12-24T16:34:00Z",
+      "dernier_succes": "2026-12-24T16:34:00Z",
+      "echecs_consecutifs": 0,
+      "motif": null
     },
     "site-5890": {
       "etat": "en_panne",
       "depuis": "2026-12-23T07:54:23Z",
-      "derniere_sonde": "2026-12-24T08:56:39Z",
+      "derniere_sonde": "2026-12-24T16:33:57Z",
       "dernier_succes": "2026-12-22T07:05:45Z",
-      "echecs_consecutifs": 5,
+      "echecs_consecutifs": 6,
       "motif": "délai dépassé"
     },
     "polcant-incidents": {
@@ -425,13 +425,6 @@
       "dernier_succes": "2026-12-24T09:02:54Z",
       "echecs_consecutifs": 0,
       "motif": null
-    }
-  },
-  "reseaux": {
-    "195.65.10.0/24": {
-      "depuis": "2026-12-24T09:04:10Z",
-      "jusqu_a": null,
-      "motif": "délai dépassé"
     }
   }
 }
