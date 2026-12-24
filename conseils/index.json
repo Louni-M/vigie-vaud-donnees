@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-23T08:00:36Z",
+  "genere": "2026-12-24T01:59:21Z",
   "conseils": [
     {
       "cle": "vd",
@@ -346,106 +346,6 @@
               "origine": "document"
             }
           ]
-        },
-        {
-          "cle": "vd/26_RES_10",
-          "numero": "26_RES_10",
-          "type": "Résolution",
-          "depose": "2026-12-09",
-          "titre": "Le Grand Conseil vaudois demande au Conseil d'État de défendre sans réserve le renforcement de l'axe ferroviaire Lausanne–Genève auprès du Conseil fédéral",
-          "auteurs": [
-            {
-              "nom": "Alexandre Berthoud",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_QUE_126",
-          "numero": "26_QUE_126",
-          "type": "Simple question",
-          "depose": "2026-12-09",
-          "titre": "Consommation propre : la protection des données a-t-elle bon dos ?",
-          "auteurs": [
-            {
-              "nom": "Henri Klunge",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-09"
-          },
-          "derniere_etape": "2026-12-09",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_QUE_125",
-          "numero": "26_QUE_125",
-          "type": "Simple question",
-          "depose": "2026-12-09",
-          "titre": "Quel congé maternité pour les femmes titulaires de CDD auxiliaires?",
-          "auteurs": [
-            {
-              "nom": "Muriel Thalmann",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-09"
-          },
-          "derniere_etape": "2026-12-09",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_MOT_87",
-          "numero": "26_MOT_87",
-          "type": "Motion",
-          "depose": "2026-12-09",
-          "titre": "Pour une augmentation de la taxe sur les boissons alcooliques étrangères",
-          "auteurs": [
-            {
-              "nom": "Kilian Duggan",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_172",
-          "numero": "26_INT_172",
-          "type": "Interpellation",
-          "depose": "2026-12-09",
-          "titre": "Maison de l’Élysée : un joyau patrimonial qui pourrait aussi contribuer à l’équilibre des finances cantonales ?",
-          "auteurs": [
-            {
-              "nom": "David Raedler",
-              "parti": "VER"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-15"
-          },
-          "derniere_etape": "2026-12-15",
-          "communes": []
         }
       ],
       "seances": 734,
@@ -1229,44 +1129,7 @@
       "objets_par_annee": {
         "2026": 8
       },
-      "recents": [
-        {
-          "cle": "5723/08_2026",
-          "numero": "08 2026",
-          "type": "Préavis",
-          "depose": "2026-12-09",
-          "titre": ".pdf",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5723/07_2026",
-          "numero": "07 2026",
-          "type": "Préavis",
-          "depose": "2026-12-09",
-          "titre": ".pdf",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5723/06_2026",
-          "numero": "06 2026",
-          "type": "Préavis",
-          "depose": "2026-12-09",
-          "titre": ".pdf",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 3,
       "prochaine_seance": null,
       "derniere_seance": "5723/2026-12-09"
