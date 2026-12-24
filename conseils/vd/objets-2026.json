@@ -1,9 +1,99 @@
 {
   "version": 1,
-  "genere": "2026-12-23T08:00:26Z",
+  "genere": "2026-12-24T09:02:58Z",
   "conseil": "vd",
   "annee": 2026,
   "objets": [
+    {
+      "cle": "vd/26_QUE_132",
+      "numero": "26_QUE_132",
+      "type": "Simple question",
+      "depose": "2026-12-22",
+      "titre": "Intégrer la CGN dans la Communauté tarifaire Mobilis est-il possible ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Rydlo",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_QUE_131",
+      "numero": "26_QUE_131",
+      "type": "Simple question",
+      "depose": "2026-12-22",
+      "titre": "Peut-on faire installer des poubelles en métal de recyclage 4 types (déchets, PET, Alu et papier) à la gare CFF de Renens ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Rydlo",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": [
+        {
+          "ofs": 5591,
+          "origine": "titre"
+        }
+      ]
+    },
+    {
+      "cle": "vd/26_QUE_130",
+      "numero": "26_QUE_130",
+      "type": "Simple question",
+      "depose": "2026-12-22",
+      "titre": "Peut-on faire s’arrêter les trains IR15 à la gare CFF de Renens ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Rydlo",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": [
+        {
+          "ofs": 5591,
+          "origine": "titre"
+        }
+      ]
+    },
+    {
+      "cle": "vd/26_POS_77",
+      "numero": "26_POS_77",
+      "type": "Postulat",
+      "depose": "2026-12-22",
+      "titre": "Victimes de violences sexuelles : pour un parcours de soins sans reste à charge",
+      "auteurs": [
+        {
+          "nom": "Mathilde Marendaz",
+          "parti": "EP"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2027-01-12"
+      },
+      "derniere_etape": "2027-01-12",
+      "communes": []
+    },
     {
       "cle": "vd/26_PAR_27",
       "numero": "26_PAR_27",
@@ -18,7 +108,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Traité",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -38,10 +128,70 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Traité",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_MOT_92",
+      "numero": "26_MOT_92",
+      "type": "Motion",
+      "depose": "2026-12-22",
+      "titre": "Décret \"Tourisme durable et quatre saisons\"",
+      "auteurs": [
+        {
+          "nom": "Jean-Marc Udriot",
+          "parti": "PLR"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2027-01-12"
+      },
+      "derniere_etape": "2027-01-12",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_178",
+      "numero": "26_INT_178",
+      "type": "Interpellation",
+      "depose": "2026-12-22",
+      "titre": "Pour un meilleur accès à l'accompagnement fiscale des contribuables à revenus modestes",
+      "auteurs": [
+        {
+          "nom": "Musa Kamenica",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2027-01-12"
+      },
+      "derniere_etape": "2027-01-12",
+      "communes": []
+    },
+    {
+      "cle": "vd/26_INT_177",
+      "numero": "26_INT_177",
+      "type": "Interpellation",
+      "depose": "2026-12-22",
+      "titre": "Sauvons nos campings !",
+      "auteurs": [
+        {
+          "nom": "José Durussel",
+          "parti": "UDC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2027-01-12"
+      },
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -78,7 +228,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -99,9 +249,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -119,9 +269,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -138,7 +288,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -198,7 +348,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -218,7 +368,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -238,7 +388,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -258,7 +408,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -278,7 +428,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Transmise au CE",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -331,9 +481,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -391,9 +541,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -431,9 +581,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -959,7 +1109,7 @@
       ],
       "nombre_auteurs": 4,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Refusé",
         "date": "2026-12-22"
       },
       "derniere_etape": "2026-12-22",
@@ -1847,9 +1997,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": [
         {
           "ofs": 5713,
@@ -1947,8 +2097,8 @@
           "parti": "UDC"
         },
         {
-          "nom": "Thanh-My Tran-Nhu",
-          "parti": "SOC"
+          "nom": "Carole Dubois",
+          "parti": "PLR"
         }
       ],
       "nombre_auteurs": 2,
@@ -2938,9 +3088,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -2958,9 +3108,9 @@
       "nombre_auteurs": 1,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-12-22"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-12-22",
+      "derniere_etape": "2027-01-12",
       "communes": []
     },
     {
@@ -3503,7 +3653,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3527,7 +3677,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3551,7 +3701,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3606,7 +3756,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Pris en considération",
         "date": "2026-11-17"
       },
       "derniere_etape": "2026-11-17",
@@ -3630,7 +3780,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3650,7 +3800,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3670,7 +3820,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3690,7 +3840,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3710,7 +3860,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3730,7 +3880,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3750,7 +3900,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3770,7 +3920,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3790,7 +3940,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3810,7 +3960,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transférer",
+        "libelle": "Transmise au CE",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3830,7 +3980,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-17"
       },
       "derniere_etape": "2026-11-17",
@@ -3854,7 +4004,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3878,7 +4028,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -3902,7 +4052,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyée à commission",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -4187,7 +4337,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Non pris en considération",
         "date": "2026-11-17"
       },
       "derniere_etape": "2026-11-17",
@@ -6861,7 +7011,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Traité",
         "date": "2026-11-03"
       },
       "derniere_etape": "2026-11-03",
@@ -7921,9 +8071,9 @@
       "nombre_auteurs": 0,
       "statut": {
         "libelle": "A l'ordre du jour",
-        "date": "2026-06-23"
+        "date": "2027-01-12"
       },
-      "derniere_etape": "2026-06-23",
+      "derniere_etape": "2027-01-12",
       "communes": [
         {
           "ofs": 5586,
@@ -8184,7 +8334,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -8917,7 +9067,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -9275,7 +9425,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-17"
       },
       "derniere_etape": "2026-11-17",
@@ -10068,7 +10218,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
@@ -10727,7 +10877,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Traité",
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
@@ -10747,7 +10897,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyé par manque de temps",
+        "libelle": "Traité",
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
@@ -12270,7 +12420,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
@@ -12415,7 +12565,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-24"
       },
       "derniere_etape": "2026-11-24",
@@ -12435,7 +12585,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -13802,7 +13952,7 @@
       ],
       "nombre_auteurs": 2,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -13842,7 +13992,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -13902,7 +14052,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "A l'ordre du jour",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",
@@ -14179,7 +14329,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",
@@ -14279,7 +14429,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Transmise au CE",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-11-10"
       },
       "derniere_etape": "2026-11-10",

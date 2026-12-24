@@ -1,8 +1,58 @@
 {
   "version": 1,
-  "genere": "2026-12-23T08:00:26Z",
+  "genere": "2026-12-24T09:02:58Z",
   "commune": 5591,
   "objets": [
+    {
+      "cle": "vd/26_QUE_131",
+      "numero": "26_QUE_131",
+      "type": "Simple question",
+      "depose": "2026-12-22",
+      "titre": "Peut-on faire installer des poubelles en métal de recyclage 4 types (déchets, PET, Alu et papier) à la gare CFF de Renens ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Rydlo",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": [
+        {
+          "ofs": 5591,
+          "origine": "titre"
+        }
+      ]
+    },
+    {
+      "cle": "vd/26_QUE_130",
+      "numero": "26_QUE_130",
+      "type": "Simple question",
+      "depose": "2026-12-22",
+      "titre": "Peut-on faire s’arrêter les trains IR15 à la gare CFF de Renens ?",
+      "auteurs": [
+        {
+          "nom": "Alexandre Rydlo",
+          "parti": "SOC"
+        }
+      ],
+      "nombre_auteurs": 1,
+      "statut": {
+        "libelle": "A l'ordre du jour",
+        "date": "2026-12-22"
+      },
+      "derniere_etape": "2026-12-22",
+      "communes": [
+        {
+          "ofs": 5591,
+          "origine": "titre"
+        }
+      ]
+    },
     {
       "cle": "vd/24_MOT_46",
       "numero": "24_MOT_46",
@@ -17,7 +67,7 @@
       ],
       "nombre_auteurs": 1,
       "statut": {
-        "libelle": "Renvoyée à commission",
+        "libelle": "Renvoyé par manque de temps",
         "date": "2026-12-16"
       },
       "derniere_etape": "2026-12-16",

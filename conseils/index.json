@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-24T01:59:21Z",
+  "genere": "2026-12-24T09:02:58Z",
   "conseils": [
     {
       "cle": "vd",
@@ -11,7 +11,7 @@
         "objets",
         "seances"
       ],
-      "objets": 8487,
+      "objets": 8501,
       "objets_par_annee": {
         "1950": 1,
         "2008": 308,
@@ -32,9 +32,235 @@
         "2023": 642,
         "2024": 705,
         "2025": 734,
-        "2026": 749
+        "2026": 756,
+        "2027": 7
       },
       "recents": [
+        {
+          "cle": "vd/26_PAR_33",
+          "numero": "26_PAR_33",
+          "type": "Recours de compétence",
+          "depose": "2027-01-12",
+          "titre": "Rapport/préavis du Bureau du Grand Conseil et prestation de serment de [particulier]",
+          "auteurs": [
+            {
+              "nom": "Céline Misiego",
+              "parti": "EP"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_PAR_31",
+          "numero": "26_PAR_31",
+          "type": "Recours de compétence",
+          "depose": "2027-01-12",
+          "titre": "Élection d’un membre suppléant au Conseil de la magistrature du Canton de Vaud",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_PAR_30",
+          "numero": "26_PAR_30",
+          "type": "Recours de compétence",
+          "depose": "2027-01-12",
+          "titre": "Élection d’un membre titulaire au Conseil de la magistrature du Canton de Vaud",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_PAR_29",
+          "numero": "26_PAR_29",
+          "type": "Recours de compétence",
+          "depose": "2027-01-12",
+          "titre": "Élection complémentaire de trois assesseur-e-s à la Cour de droit administratif et public du Tribunal cantonal - Législature 2025-2029",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_PAR_28",
+          "numero": "26_PAR_28",
+          "type": "Recours de compétence",
+          "depose": "2027-01-12",
+          "titre": "Élection complémentaire d’un-e assesseur-e à la Cour des assurances sociales du Tribunal cantonal - Législature 2025-2029",
+          "auteurs": [
+            {
+              "nom": "Nicolas Bolay",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_LEG_211",
+          "numero": "26_LEG_211",
+          "type": "Décret/Loi",
+          "depose": "2027-01-12",
+          "titre": "Concernant l'exercice du droit de référendum cantonal contre l’arrêté fédéral portant approbation de l’accord de libre-échange entre les États de l’AELE et le Mercosur",
+          "auteurs": [
+            {
+              "nom": "Yann Glayre",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/24_LEG_175",
+          "numero": "24_LEG_175",
+          "type": "Décret/Loi",
+          "depose": "2027-01-12",
+          "titre": "Modifiant la loi du 26 septembre 2017 d’organisation de la prévention et de la lutte contre la violence domestique (LOVD) et le Code de droit privé judiciaire vaudois (CDPJ) et",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_132",
+          "numero": "26_QUE_132",
+          "type": "Simple question",
+          "depose": "2026-12-22",
+          "titre": "Intégrer la CGN dans la Communauté tarifaire Mobilis est-il possible ?",
+          "auteurs": [
+            {
+              "nom": "Alexandre Rydlo",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_QUE_131",
+          "numero": "26_QUE_131",
+          "type": "Simple question",
+          "depose": "2026-12-22",
+          "titre": "Peut-on faire installer des poubelles en métal de recyclage 4 types (déchets, PET, Alu et papier) à la gare CFF de Renens ?",
+          "auteurs": [
+            {
+              "nom": "Alexandre Rydlo",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": [
+            {
+              "ofs": 5591,
+              "origine": "titre"
+            }
+          ]
+        },
+        {
+          "cle": "vd/26_QUE_130",
+          "numero": "26_QUE_130",
+          "type": "Simple question",
+          "depose": "2026-12-22",
+          "titre": "Peut-on faire s’arrêter les trains IR15 à la gare CFF de Renens ?",
+          "auteurs": [
+            {
+              "nom": "Alexandre Rydlo",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2026-12-22"
+          },
+          "derniere_etape": "2026-12-22",
+          "communes": [
+            {
+              "ofs": 5591,
+              "origine": "titre"
+            }
+          ]
+        },
+        {
+          "cle": "vd/26_POS_77",
+          "numero": "26_POS_77",
+          "type": "Postulat",
+          "depose": "2026-12-22",
+          "titre": "Victimes de violences sexuelles : pour un parcours de soins sans reste à charge",
+          "auteurs": [
+            {
+              "nom": "Mathilde Marendaz",
+              "parti": "EP"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
         {
           "cle": "vd/26_PAR_27",
           "numero": "26_PAR_27",
@@ -49,7 +275,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Traité",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -69,10 +295,70 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Traité",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_MOT_92",
+          "numero": "26_MOT_92",
+          "type": "Motion",
+          "depose": "2026-12-22",
+          "titre": "Décret \"Tourisme durable et quatre saisons\"",
+          "auteurs": [
+            {
+              "nom": "Jean-Marc Udriot",
+              "parti": "PLR"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_INT_178",
+          "numero": "26_INT_178",
+          "type": "Interpellation",
+          "depose": "2026-12-22",
+          "titre": "Pour un meilleur accès à l'accompagnement fiscale des contribuables à revenus modestes",
+          "auteurs": [
+            {
+              "nom": "Musa Kamenica",
+              "parti": "SOC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
+          "communes": []
+        },
+        {
+          "cle": "vd/26_INT_177",
+          "numero": "26_INT_177",
+          "type": "Interpellation",
+          "depose": "2026-12-22",
+          "titre": "Sauvons nos campings !",
+          "auteurs": [
+            {
+              "nom": "José Durussel",
+              "parti": "UDC"
+            }
+          ],
+          "nombre_auteurs": 1,
+          "statut": {
+            "libelle": "A l'ordre du jour",
+            "date": "2027-01-12"
+          },
+          "derniere_etape": "2027-01-12",
           "communes": []
         },
         {
@@ -109,7 +395,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -130,9 +416,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-22"
+            "date": "2027-01-12"
           },
-          "derniere_etape": "2026-12-22",
+          "derniere_etape": "2027-01-12",
           "communes": []
         },
         {
@@ -150,9 +436,9 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "A l'ordre du jour",
-            "date": "2026-12-22"
+            "date": "2027-01-12"
           },
-          "derniere_etape": "2026-12-22",
+          "derniere_etape": "2027-01-12",
           "communes": []
         },
         {
@@ -169,7 +455,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyé par manque de temps",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -229,7 +515,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Renvoyée à commission",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -249,7 +535,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -269,7 +555,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -289,7 +575,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -309,7 +595,7 @@
           ],
           "nombre_auteurs": 1,
           "statut": {
-            "libelle": "A l'ordre du jour",
+            "libelle": "Transmise au CE",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -1437,7 +1723,7 @@
     "5588": 18,
     "5589": 61,
     "5590": 74,
-    "5591": 188,
+    "5591": 190,
     "5592": 22,
     "5601": 15,
     "5604": 12,
