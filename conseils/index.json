@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-24T09:02:58Z",
+  "genere": "2026-12-24T09:03:13Z",
   "conseils": [
     {
       "cle": "vd",
@@ -986,11 +986,24 @@
         "preavis",
         "seances"
       ],
-      "objets": 8,
+      "objets": 9,
       "objets_par_annee": {
-        "2026": 8
+        "2026": 9
       },
-      "recents": [],
+      "recents": [
+        {
+          "cle": "5401/2026-17",
+          "numero": "2026-17",
+          "type": "Préavis",
+          "depose": "2026-12-24",
+          "titre": "Assainissement de l'estacade au Chemin de l'Ecluse",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        }
+      ],
       "seances": 6,
       "prochaine_seance": null,
       "derniere_seance": "5401/2026-12-10"
