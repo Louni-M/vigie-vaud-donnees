@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-25T01:55:08Z",
+  "genere": "2026-12-25T09:11:35Z",
   "conseils": [
     {
       "cle": "vd",
@@ -986,9 +986,9 @@
         "preavis",
         "seances"
       ],
-      "objets": 9,
+      "objets": 10,
       "objets_par_annee": {
-        "2026": 9
+        "2026": 10
       },
       "recents": [
         {
@@ -997,6 +997,18 @@
           "type": "Préavis",
           "depose": "2026-12-24",
           "titre": "Assainissement de l'estacade au Chemin de l'Ecluse",
+          "auteurs": [],
+          "nombre_auteurs": 0,
+          "statut": null,
+          "derniere_etape": null,
+          "communes": []
+        },
+        {
+          "cle": "5401/2026-16",
+          "numero": "2026-16",
+          "type": "Préavis",
+          "depose": "2026-12-24",
+          "titre": "Stratégie de communication 2026-2031",
           "auteurs": [],
           "nombre_auteurs": 0,
           "statut": null,
