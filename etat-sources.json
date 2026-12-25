@@ -1,62 +1,62 @@
 {
   "version": 1,
-  "genere": "2026-12-25T09:04:48Z",
+  "genere": "2026-12-25T16:37:48Z",
   "sources": {
     "camac-permis": {
       "etat": "disponible",
       "depuis": "2026-12-10T08:19:11Z",
-      "derniere_sonde": "2026-12-25T09:04:48Z",
-      "dernier_succes": "2026-12-25T09:04:48Z",
+      "derniere_sonde": "2026-12-25T16:37:48Z",
+      "dernier_succes": "2026-12-25T16:37:48Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "dgmr-restrictions": {
       "etat": "disponible",
       "depuis": "2026-12-10T08:19:13Z",
-      "derniere_sonde": "2026-12-25T09:04:50Z",
-      "dernier_succes": "2026-12-25T09:04:50Z",
+      "derniere_sonde": "2026-12-25T16:37:50Z",
+      "dernier_succes": "2026-12-25T16:37:50Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "transport-departs": {
       "etat": "disponible",
       "depuis": "2026-12-11T18:16:26Z",
-      "derniere_sonde": "2026-12-25T09:04:51Z",
-      "dernier_succes": "2026-12-25T09:04:51Z",
+      "derniere_sonde": "2026-12-25T16:37:50Z",
+      "dernier_succes": "2026-12-25T16:37:50Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-vd": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:03Z",
-      "derniere_sonde": "2026-12-25T09:04:51Z",
-      "dernier_succes": "2026-12-25T09:04:51Z",
+      "derniere_sonde": "2026-12-25T16:37:51Z",
+      "dernier_succes": "2026-12-25T16:37:51Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5586": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-25T09:04:52Z",
-      "dernier_succes": "2026-12-25T09:04:52Z",
+      "derniere_sonde": "2026-12-25T16:37:52Z",
+      "dernier_succes": "2026-12-25T16:37:52Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "openparldata-5938": {
       "etat": "disponible",
       "depuis": "2026-10-16T16:21:04Z",
-      "derniere_sonde": "2026-12-25T09:04:52Z",
-      "dernier_succes": "2026-12-25T09:04:52Z",
+      "derniere_sonde": "2026-12-25T16:37:52Z",
+      "dernier_succes": "2026-12-25T16:37:52Z",
       "echecs_consecutifs": 0,
       "motif": null
     },
     "site-5414": {
       "etat": "disponible",
       "depuis": "2026-12-23T21:22:06Z",
-      "derniere_sonde": "2026-12-25T09:05:20Z",
+      "derniere_sonde": "2026-12-25T16:38:23Z",
       "dernier_succes": "2026-12-25T09:05:20Z",
-      "echecs_consecutifs": 0,
-      "motif": null
+      "echecs_consecutifs": 1,
+      "motif": "délai dépassé"
     },
     "site-5458": {
       "etat": "disponible",
@@ -91,12 +91,12 @@
       "motif": null
     },
     "site-5634": {
-      "etat": "disponible",
-      "depuis": "2026-12-22T00:42:00Z",
-      "derniere_sonde": "2026-12-25T09:07:35Z",
+      "etat": "en_panne",
+      "depuis": "2026-12-25T09:07:35Z",
+      "derniere_sonde": "2026-12-25T16:38:30Z",
       "dernier_succes": "2026-12-24T08:58:38Z",
-      "echecs_consecutifs": 1,
-      "motif": "délai dépassé"
+      "echecs_consecutifs": 2,
+      "motif": "accès refusé"
     },
     "site-5643": {
       "etat": "disponible",
@@ -413,9 +413,9 @@
     "site-5890": {
       "etat": "en_panne",
       "depuis": "2026-12-23T07:54:23Z",
-      "derniere_sonde": "2026-12-25T09:06:10Z",
+      "derniere_sonde": "2026-12-25T16:39:00Z",
       "dernier_succes": "2026-12-22T07:05:45Z",
-      "echecs_consecutifs": 9,
+      "echecs_consecutifs": 10,
       "motif": "délai dépassé"
     },
     "polcant-incidents": {
@@ -429,7 +429,7 @@
   },
   "reseaux": {
     "195.65.10.0/24": {
-      "depuis": "2026-12-25T09:12:12Z",
+      "depuis": "2026-12-25T16:38:23Z",
       "jusqu_a": null,
       "motif": "délai dépassé"
     }
