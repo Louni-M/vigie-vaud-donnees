@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-26T01:50:23Z",
+  "genere": "2026-12-29T02:36:07Z",
   "conseils": [
     {
       "cle": "vd",
@@ -600,38 +600,6 @@
           },
           "derniere_etape": "2026-12-22",
           "communes": []
-        },
-        {
-          "cle": "vd/V_14.12.2026",
-          "numero": "V 14.12.2026",
-          "type": "Consultation",
-          "depose": "2026-12-14",
-          "titre": "Réforme du financement uniforme des soins (EFAS): avant-projet de loi d’application",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": {
-            "libelle": "Réforme du financement uniforme des soins (EFAS): avant-projet de loi d’application",
-            "date": "2027-01-31"
-          },
-          "derniere_etape": "2027-01-31",
-          "communes": [
-            {
-              "ofs": 5890,
-              "origine": "document"
-            },
-            {
-              "ofs": 5642,
-              "origine": "document"
-            },
-            {
-              "ofs": 5724,
-              "origine": "document"
-            },
-            {
-              "ofs": 5586,
-              "origine": "document"
-            }
-          ]
         }
       ],
       "seances": 734,
@@ -1151,44 +1119,7 @@
       "objets_par_annee": {
         "2026": 7
       },
-      "recents": [
-        {
-          "cle": "5636/08-2026",
-          "numero": "08-2026",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis relatif à la détermination de plafonds d'endettement et de rsiques pour cautionnement pour la législature 2026-2031",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5636/06-2026",
-          "numero": "06-2026",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis relatif au budget 2027",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5636/05-2026",
-          "numero": "05-2026",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis relatif à l'attribution des compétences municipales à la Municipalité pour la législaure 2026-2031",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 5,
       "prochaine_seance": null,
       "derniere_seance": "5636/2026-12-14"
@@ -1224,68 +1155,7 @@
       "objets_par_annee": {
         "2026": 16
       },
-      "recents": [
-        {
-          "cle": "5673/15",
-          "numero": "15",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis n° 15",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5673/14",
-          "numero": "14",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis n° 14",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5673/13",
-          "numero": "13",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis n° 13",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5673/12",
-          "numero": "12",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis n° 12",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5673/11",
-          "numero": "11",
-          "type": "Préavis",
-          "depose": "2026-12-14",
-          "titre": "Préavis n° 11",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 3,
       "prochaine_seance": null,
       "derniere_seance": "5673/2026-12-14"
