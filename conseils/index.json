@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-29T10:12:08Z",
+  "genere": "2026-12-29T23:44:11Z",
   "conseils": [
     {
       "cle": "vd",
@@ -456,146 +456,6 @@
           "nombre_auteurs": 1,
           "statut": {
             "libelle": "Renvoyé par manque de temps",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_QUE_128",
-          "numero": "26_QUE_128",
-          "type": "Simple question",
-          "depose": "2026-12-15",
-          "titre": "Préparations propres des drogueries : à quand la simplification administrative ?",
-          "auteurs": [
-            {
-              "nom": "Quentin Racine",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
-          },
-          "derniere_etape": "2026-12-15",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_QUE_127",
-          "numero": "26_QUE_127",
-          "type": "Simple question",
-          "depose": "2026-12-15",
-          "titre": "Inscrire une formation obligatoire sur l’égalité dans la formation initiale des enseignant·es",
-          "auteurs": [
-            {
-              "nom": "Céline Misiego",
-              "parti": "EP"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "A l'ordre du jour",
-            "date": "2026-12-15"
-          },
-          "derniere_etape": "2026-12-15",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_MOT_88",
-          "numero": "26_MOT_88",
-          "type": "Motion",
-          "depose": "2026-12-15",
-          "titre": "Modification de la LVLEI",
-          "auteurs": [
-            {
-              "nom": "Cédric Weissert",
-              "parti": "UDC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Renvoyée à commission",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_176",
-          "numero": "26_INT_176",
-          "type": "Interpellation",
-          "depose": "2026-12-15",
-          "titre": "Protection de l'enfance dans la Broye : évitons les ruptures de suivis en cas de changement de canton !",
-          "auteurs": [
-            {
-              "nom": "Sébastien Pedroli",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_175",
-          "numero": "26_INT_175",
-          "type": "Interpellation",
-          "depose": "2026-12-15",
-          "titre": "Loi sur l’appui au développement économique (LADE), des financements qui questionnent…",
-          "auteurs": [
-            {
-              "nom": "Denis Corboz",
-              "parti": "SOC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_174",
-          "numero": "26_INT_174",
-          "type": "Interpellation",
-          "depose": "2026-12-15",
-          "titre": "13e rente AVS : quelles conséquences fiscales et sociales pour les retraités vaudois ?",
-          "auteurs": [
-            {
-              "nom": "Alexandre Berthoud",
-              "parti": "PLR"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
-            "date": "2026-12-22"
-          },
-          "derniere_etape": "2026-12-22",
-          "communes": []
-        },
-        {
-          "cle": "vd/26_INT_173",
-          "numero": "26_INT_173",
-          "type": "Interpellation",
-          "depose": "2026-12-15",
-          "titre": "Coûts à l'assurance maladie des sans papiers",
-          "auteurs": [
-            {
-              "nom": "Cédric Weissert",
-              "parti": "UDC"
-            }
-          ],
-          "nombre_auteurs": 1,
-          "statut": {
-            "libelle": "Transmise au CE",
             "date": "2026-12-22"
           },
           "derniere_etape": "2026-12-22",
@@ -1173,20 +1033,7 @@
       "objets_par_annee": {
         "2026": 12
       },
-      "recents": [
-        {
-          "cle": "5707/15-25",
-          "numero": "15/25",
-          "type": "Préavis",
-          "depose": "2026-12-15",
-          "titre": "Budget 2027",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 4,
       "prochaine_seance": null,
       "derniere_seance": "5707/2026-12-16"
