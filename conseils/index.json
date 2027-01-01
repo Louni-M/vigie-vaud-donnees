@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere": "2026-12-31T00:09:24Z",
+  "genere": "2027-01-01T02:13:12Z",
   "conseils": [
     {
       "cle": "vd",
@@ -951,32 +951,7 @@
       "objets_par_annee": {
         "2026": 11
       },
-      "recents": [
-        {
-          "cle": "5714/10-2026",
-          "numero": "10-2026",
-          "type": "Préavis",
-          "depose": "2026-12-17",
-          "titre": "Préavis 10-2026",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        },
-        {
-          "cle": "5714/09-2026",
-          "numero": "09-2026",
-          "type": "Préavis",
-          "depose": "2026-12-17",
-          "titre": "Préavis 09-2026",
-          "auteurs": [],
-          "nombre_auteurs": 0,
-          "statut": null,
-          "derniere_etape": null,
-          "communes": []
-        }
-      ],
+      "recents": [],
       "seances": 3,
       "prochaine_seance": null,
       "derniere_seance": "5714/2026-12-17"
